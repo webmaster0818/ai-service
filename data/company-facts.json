@@ -382,5 +382,21 @@
    "生成AI": false
   },
   "checkedAt": "2026-11-24"
+ },
+ {
+  "name": "株式会社ウェスタナ",
+  "officialUrl": "https://www.westana.co.jp/",
+  "infoPageUrl": "https://www.westana.co.jp/about/",
+  "founded": "2019年6月28日",
+  "hq": "〒658-0032 神戸市東灘区向洋町中6-9 神戸ファッションマート7F",
+  "representative": "井上 勝典",
+  "mentions": {
+   "AEO": true,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-11-29"
  }
 ]

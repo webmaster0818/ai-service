@@ -533,7 +533,7 @@
   "rows": [
    {
     "label": "事業内容",
-    "text": "会社概要の記載は、生成AI事業（AIゼロイチセミナー、AI導入・活用支援、生成AIコンサルティング、複数LLMのAPI連携による生成AIシステム開発）、ウェブ関連業務（ホームページ制作、ウェブマーケティング、SNS運用代行、SEO対策、インターネット広告）、システム構築、セールスプロモーション、撮影、教育・研修事業などです。",
+    "text": "会社概要の記載は、AIシステム開発（ChatGPT・Gemini・Claude など複数のAIを連携した業務別のAI導入）、AIコンサルティング（AI検索対策（AEO）・AI診断・AI顧問）、AI×ウェブマーケティング（SEO・MEO・AEO、ホームページ制作、インターネット広告、SNS運用代行）、AI教育（AIゼロイチセミナー・講師派遣・AIリスキリング講座）と、創業以来の業務（業務システムの開発、販促とPR、撮影と映像制作、新商品・新事業の開発支援）です。",
     "source": "https://www.westana.co.jp/about/"
    },
    {
@@ -562,7 +562,7 @@
     "source": "https://www.westana.co.jp/about/"
    }
   ],
-  "checkedAt": "2026-11-11",
+  "checkedAt": "2026-11-29",
   "ldWebPage": true
  },
  "crevia-ts": {
