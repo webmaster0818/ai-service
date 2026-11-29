@@ -578,3 +578,4 @@
 - **料金欄（見かけの不一致）**: AIコンサル 月10万円〜（税別）は priceSource、AI顧問 月50,000円は `/ai/ai-komon/`、AI開発 10万/50万円〜は `/ai/development/`、nanopico 月7,000円は `/ai/nanopico/`、HP制作 50万円〜は `/web-marketing/` で一致 → priceNote に掲載ページと確認日を追記、AIコンサルに「最低契約期間6か月」を追記
 - **実績（実際に食い違い）**: `/ai/` の AIゼロイチセミナー「延べ950社・1,400名超」→ 現行「延べ990社・1,500名超」に。service-facts・category-keep の両方。company-summary の「事業内容」行を `/about/` の現行の区分（AIシステム開発／AIコンサル／AI×ウェブマーケ／AI教育／創業以来の業務）に書き直し checkedAt 11-29。他の行（料金・所在地・法人番号）は一致
 - `--rescore --dry --only ウェスタナ` 差分0。残りの未登録（W-ENDLESS・カンドウ・福岡ECサイト・アズ・マーケティング、and media・Cozies）は未変更。「当サイトでは…おすすめ」同型（11/20 の A/B）は未変更
+- HEAD の worktree（/tmp/tox1129/wt・作業後削除）でビルド。precheck ✅ 235頁・計測リンク 0→0。表示テキストの差分は `/company/westana/` と、更新日の表示が変わったトップ・/data/・ウェスタナの9領域ページ（sitemap lastmod 12URL）。source `ae08db2` → deploy `d819eb66f`（09:24 push → 09:44 反映・本番 ?cb= で「990社」2件・旧「950社」「1,400名」0件・設立/代表者行あり）。Indexing は枠切れ（0/55）のため sitemap 再送
