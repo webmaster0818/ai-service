@@ -571,3 +571,10 @@
 - service-facts・category-keep の両方。`--rescore --dry --only` 2社とも差分0（checkedAt のみ）。priceDisclosed 不変
 - 「当サイトでは…おすすめ／勧め」再発チェック（文単位・content 全体＋deploy の HTML）：新規 0。残るのは news-20261102-14/18 の見解明記2件のみ（11/25 から残置）
 - HEAD の worktree（/tmp/tox1128/wt）でビルド。precheck ✅ 235頁・計測リンク 0→0。表示テキストの差分は `/company/mbsd/`・`/company/likg/` のみ・sitemap 差分なし。source `469dcca` → deploy `9842ab387`（10:00 push）
+
+### 2026-11-29（朝）ウェスタナを company-facts に登録・料金欄の出典照合
+- 料金欄の機械照合で未対応だった社と company-facts 未登録の社が重なる **ウェスタナ** を公式で照合（11/29 curl）
+- **company-facts に登録（24社目）**: 設立 2019年6月28日（公式表記は「令和元年（2019年）6月28日」）・代表者 井上 勝典・〒658-0032 神戸市東灘区向洋町中6-9 神戸ファッションマート7F は `/about/`。資本金・従業員数は掲載なし。mentions は `/about/` 本文で AEO・生成AI が true（AIO はナビ・フッターのみ）。国税庁 7140001114134 の所在地（同ビル7Ｆ）と一致
+- **料金欄（見かけの不一致）**: AIコンサル 月10万円〜（税別）は priceSource、AI顧問 月50,000円は `/ai/ai-komon/`、AI開発 10万/50万円〜は `/ai/development/`、nanopico 月7,000円は `/ai/nanopico/`、HP制作 50万円〜は `/web-marketing/` で一致 → priceNote に掲載ページと確認日を追記、AIコンサルに「最低契約期間6か月」を追記
+- **実績（実際に食い違い）**: `/ai/` の AIゼロイチセミナー「延べ950社・1,400名超」→ 現行「延べ990社・1,500名超」に。service-facts・category-keep の両方。company-summary の「事業内容」行を `/about/` の現行の区分（AIシステム開発／AIコンサル／AI×ウェブマーケ／AI教育／創業以来の業務）に書き直し checkedAt 11-29。他の行（料金・所在地・法人番号）は一致
+- `--rescore --dry --only ウェスタナ` 差分0。残りの未登録（W-ENDLESS・カンドウ・福岡ECサイト・アズ・マーケティング、and media・Cozies）は未変更。「当サイトでは…おすすめ」同型（11/20 の A/B）は未変更
