@@ -579,3 +579,9 @@
 - **実績（実際に食い違い）**: `/ai/` の AIゼロイチセミナー「延べ950社・1,400名超」→ 現行「延べ990社・1,500名超」に。service-facts・category-keep の両方。company-summary の「事業内容」行を `/about/` の現行の区分（AIシステム開発／AIコンサル／AI×ウェブマーケ／AI教育／創業以来の業務）に書き直し checkedAt 11-29。他の行（料金・所在地・法人番号）は一致
 - `--rescore --dry --only ウェスタナ` 差分0。残りの未登録（W-ENDLESS・カンドウ・福岡ECサイト・アズ・マーケティング、and media・Cozies）は未変更。「当サイトでは…おすすめ」同型（11/20 の A/B）は未変更
 - HEAD の worktree（/tmp/tox1129/wt・作業後削除）でビルド。precheck ✅ 235頁・計測リンク 0→0。表示テキストの差分は `/company/westana/` と、更新日の表示が変わったトップ・/data/・ウェスタナの9領域ページ（sitemap lastmod 12URL）。source `ae08db2` → deploy `d819eb66f`（09:24 push → 09:44 反映・本番 ?cb= で「990社」2件・旧「950社」「1,400名」0件・設立/代表者行あり）。Indexing は枠切れ（0/55）のため sitemap 再送
+
+### 2026-11-30（朝）W-ENDLESS を company-facts に登録・料金欄を現行プランに
+- **company-facts に登録（25社目）**: 設立 2014年12月24日・資本金 9,000,000円・従業員 74名（2025年11月時点）・代表取締役 平峯 翔一・〒550-0013 大阪市西区新町1丁目4番24号 大阪四ツ橋新町ビル7階 は `/company/`（11/30 curl）。mentions は会社情報の本文に該当語なし（LLMO はナビのみ）で全 false。国税庁は 3010401178126「株式会社Ｗ‐ＥＮＤＬＥＳＳ」（所在地一致）。この法人は 2023-10-30 指定の旧 ＭＣＰ２１→Ｗグループで、2025-02-01 に旧 株式会社Ｗ－ＥＮＤＬＥＳＳ（9120001187997・2015-10-05 指定・合併で閉鎖）を吸収合併し商号を継いだ。公式の設立日は旧法人側の日付とみられるが、公式表記のまま載せた
+- **料金欄（実際に食い違い）**: 根拠の `/blog/servicelist/llmo-consulting/` は `/service/llmo-consulting/` へ 301 で、ページが作り替わっていた。現行は LLMO無料診断・トライアル 3ヶ月30万円（一括）・コンサル 月額30万円〜・運用代行 月額50万円〜で、旧 priceNote の「LLMO診断プラン 15万円」「最短3ヶ月」「FAQ の6か月・SEO＋LLMO 月80万円」「税別」はいずれも無い → priceNote を現行値に書き直し（税込・税別の記載なし／掲載ページと確認日）、priceSource と llmo の根拠を新URLに（category-keep・service-facts の両方）。`--rescore --dry --only W-ENDLESS` 差分0
+- ⚠️ **AEO の根拠が消えた**: 新ページ・トップ・`/service/` のいずれにも「AEO」の語がない（11/30 確認）。AEO から外すと AEO 46→45 社になるため判断待ちとして aeo の根拠（旧URL）は未変更
+- HEAD の worktree（/tmp/tox1130/wt）でビルド。precheck ✅ 235頁・計測リンク 0→0。表示テキストの差分は `/company/w-endless/` のみ。source `52d3ca8` → deploy `98ef5c6b4`（09:28 push → 09:54 反映・本番 ?cb= で代表者・設立・「LLMO無料診断」あり、旧「LLMO診断プラン 15万円」「月額80万円」「いずれも税別」0件・sitemap 235）。Indexing は枠切れ（0/55）のため sitemap 再送（成功1）
