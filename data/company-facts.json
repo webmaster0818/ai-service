@@ -398,5 +398,23 @@
    "生成AI": true
   },
   "checkedAt": "2026-11-29"
+ },
+ {
+  "name": "株式会社W-ENDLESS",
+  "officialUrl": "https://www.w-endless.co.jp/",
+  "infoPageUrl": "https://www.w-endless.co.jp/company/",
+  "founded": "2014年12月24日",
+  "capital": "9,000,000円",
+  "employees": "74名（2025年11月時点）",
+  "hq": "〒550-0013 大阪市西区新町1丁目4番24号 大阪四ツ橋新町ビル7階",
+  "representative": "平峯 翔一",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-11-30"
  }
 ]

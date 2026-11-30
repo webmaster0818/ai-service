@@ -211,7 +211,7 @@
   },
   "株式会社W-ENDLESS": {
    "aeo": "https://www.w-endless.co.jp/blog/servicelist/llmo-consulting/",
-   "llmo": "https://www.w-endless.co.jp/blog/servicelist/llmo-consulting/"
+   "llmo": "https://www.w-endless.co.jp/service/llmo-consulting/"
   },
   "株式会社トライエッジ": {
    "aeo": "https://triedge.co.jp/service/aeo",
@@ -597,8 +597,8 @@
   },
   "株式会社W-ENDLESS": {
    "priceDisclosed": true,
-   "priceNote": "LLMOコンサルティング（AIO/GEO/AEO・AI検索対策）はトライアルプラン 30万円／3ヶ月・LLMO診断プラン 15万円（単発）・LLMOコンサルティングプラン 月30万円（最短3ヶ月。同ページのFAQでは「月額30万円・6か月から」）・運用代行プラン 月50万円〜（最短3ヶ月）。SEO＋LLMOコンサルティングは月額80万円から（FAQ）。いずれも税別で、支援範囲やサイト規模により見積もりが異なる場合あり",
-   "priceSource": "https://www.w-endless.co.jp/blog/servicelist/llmo-consulting/",
+   "priceNote": "LLMOコンサルティングは LLMO無料診断（無料の簡易診断）・LLMOトライアルプラン 3ヶ月 30万円（一括。1ヶ月あたり10万円）・LLMOコンサルティングプラン 月額30万円〜・LLMO運用代行プラン 月額50万円〜（税込・税別の記載なし）。金額は出典ページに記載（旧URL /blog/servicelist/llmo-consulting/ から転送。2026-11-30 確認）",
+   "priceSource": "https://www.w-endless.co.jp/service/llmo-consulting/",
    "casesDisclosed": true,
    "casesCount": null,
    "casesSource": "https://www.w-endless.co.jp/blog/achievement/"
