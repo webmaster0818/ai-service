@@ -416,5 +416,23 @@
    "生成AI": false
   },
   "checkedAt": "2026-11-30"
+ },
+ {
+  "name": "株式会社カンドウコーポレーション",
+  "officialUrl": "https://can-do.co.jp/",
+  "infoPageUrl": "https://can-do.co.jp/about/",
+  "founded": "1991年2月15日",
+  "capital": "2600万円",
+  "employees": "9名",
+  "hq": "〒733-0003 広島市西区三篠町3丁目6-5 グランディール三篠2F",
+  "representative": "代表取締役会長 福原勘二／代表取締役社長 小田英男",
+  "mentions": {
+   "AEO": true,
+   "LLMO": true,
+   "GEO": true,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-01"
  }
 ]
