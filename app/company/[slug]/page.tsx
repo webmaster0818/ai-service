@@ -3,6 +3,11 @@ import { notFound } from 'next/navigation'
 import { companies, findBySlug, slugOf, profileOf, summaryOf, CATEGORIES, labelOf, inCategory, SITE } from '@/lib/data'
 import Link from 'next/link'
 import { JsonLd, breadcrumb, companyLd, ogFor } from '@/lib/seo'
+import thin from '@/data/company-noindex.json'
+
+// 2026-12-01 書き写しページ点検：そのページだけの本文が300字未満の会社ページは noindex（data/company-noindex.json）
+const NOINDEX = new Set<string>(thin.slugs)
+const robotsOf = (slug: string) => (NOINDEX.has(slug) ? { robots: { index: false, follow: true } } : {})
 
 export function generateStaticParams() {
   return companies().map((c) => ({ slug: slugOf(c) }))
@@ -21,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: sm.description,
     alternates: { canonical: `${SITE.origin}/company/${slug}/` },
     openGraph: ogFor(`${SITE.origin}/company/${slug}/`),
+    ...robotsOf(slug),
   }
   return {
     title: `${c.name}が公式サイトで掲げている領域と開示状況`,
@@ -33,6 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       : `${c.name}が公式サイトで掲げているのは${cats}です。料金と実績の公開状況を、確認日と出典URLを付して掲載しています。`,
     alternates: { canonical: `${SITE.origin}/company/${slug}/` },
     openGraph: ogFor(`${SITE.origin}/company/${slug}/`),
+    ...robotsOf(slug),
   }
 }
 

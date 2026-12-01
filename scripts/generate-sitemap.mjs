@@ -17,7 +17,9 @@ const has = (c) => all.some((x) => (x.categories || []).includes(c))
 // lib/data.ts の slugOf と同じ規則（汎用サブドメインを飛ばす）。ずれると sitemap から漏れる
 const GENERIC = new Set(['www', 'about', 'corp', 'corporate', 'company', 'info', 'jp', 'hp', 'home', 'web', 'site'])
 const slugOf = (c) => { try { const l = new URL(c.officialUrl).hostname.toLowerCase().split('.'); while (l.length > 2 && GENERIC.has(l[0])) l.shift(); return l[0] } catch { return c.name } }
-const urls = ['/', '/data/', ...CATS.filter(has).map(c => `/category/${c}/`), ...all.map(c => `/company/${slugOf(c)}/`)]
+// 2026-12-01 書き写しページ点検で noindex にした会社ページは sitemap に入れない（data/company-noindex.json）
+const NOINDEX = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'company-noindex.json'), 'utf-8')).slugs)
+const urls = ['/', '/data/', ...CATS.filter(has).map(c => `/category/${c}/`), ...all.map(c => `/company/${slugOf(c)}/`).filter(u => !NOINDEX.has(u.split('/')[2]))]
 const today = all.map(c => c.checkedAt).sort().pop()
 // 記事は前付けの updated（無ければ published）を lastmod にする。draft: true は出さない（lib/articles.ts と同じ規則）
 const ADIR = path.join(ROOT, 'content', 'articles')
