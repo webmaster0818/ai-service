@@ -522,6 +522,16 @@
 - 他セッションの未追跡記事があるため HEAD の worktree（/tmp/c1120/tox-work/wt）でビルド。precheck ✅ 215頁・計測リンク 0→0・表示テキストの差分は4ページ＋sitemap lastmod 4URL。source `97b38f4` → deploy `b09dc830`（16:08 push → 16:11 反映、本番 ?cb= で新 title 4件・旧 title 0件・sitemap 215）
 - 落ちたページ（queue-tech・TOP・naisei-shien・araya・fixer・gixo・go-spiral・mediareach・webridge）は 11/18 の判定と同じ
 
+### 2026-11-21（朝）
+- **株式会社IDEATECHを追加（126→127社・sitemap 217→218・AEO 45→46・LLMO 49→50・Web制作 44→45・生成AI研修 35→36）**。AEO（最も薄い領域）狙い。港区南青山の BtoB PR・マーケティング会社（2010年2月 株式会社ベイニッチとして創業・2021年9月社名変更）。候補は WebSearch「アンサーエンジン最適化 AEO サービス」系の結果から ITreview の AEO カテゴリ（IDEA LLMO BOARD 掲載）を辿った。公式サイトを 11/21 に確認（Yahoo 検索は使っていない）
+  - officialUrl `ideatech.jp`（slug `ideatech`）。根拠 `/service/x-questions/`（「X-Questions®」＝「ChatGPT・Perplexity への被引用率を高め…AEO特化サービス」。`/service/`（サービス一覧）に「Q&A型 AEO X-Questions®」として掲載＝BoostX のような独立LPではない）＝aeo／`/service/idea-llmo/`（IDEA LLMO™ BtoB向けLLMO戦略支援）＝llmo／`/service/idea-design/`（AI対策Webサイトの構築・運用）＝web-seisaku／`/service/idea-ai/`（生成AI実践研修 e-ラーニング全21コマ）＝ai-kenshu（自動判定の根拠はトップ → keep で差し替え）
+  - reject: ai-kaihatsu（トップのメニュー名「AI研修・AI開発」のみ。IDEA AI のページは研修だけ）・naisei-shien（トップの紹介文のみ）・dx-consul（トップ）・rag（LLMO BOARD の FAQ の RAG 説明）・gyomu-jidoka（研修ページの受講者事例）
+  - 料金: AEO・LLMO は金額なし。IDEA DESIGN の LP 10万円〜／小規模 30万円〜／コーポレート 50万円〜・初回分析 50万円・運用 月5万円〜（税別）と IDEA AI 330,000円/人（税込）が公開 → priceDisclosed true。実績はトップの「支援企業数 800社以上」（会社全体の件数と明記）。X-Questions の「被引用率3倍」等の効果値は載せていない
+  - **`data/company-facts.json` に登録**（22社目）: 設立 2010年2月（ベイニッチとして創業・2021年9月社名変更）・代表取締役社長 石川 友夫・〒107-0062 東京都港区南青山2丁目11番17号 第一法規ビル3階 は `/info/company/`（11/21 確認）。資本金・従業員数は掲載なし。mentions は会社概要本文で LLMO・生成AI が true（AEO は会社概要に無い）
+- 見送り（同じ調査で見た社）: ドットアンドノード（静岡・`/aio-geo-shindan/` とトップに AEO 表記なし。AEO はプレスリリースの用語解説のみ）、ipe（`/service/llmo/` に AEO なし）、Dr.AISEO（AEO 表記なし・11/20 と同じ）、デジタルアイデンティティ（`/service/seo/llmo/`）・メディアグロース（`/llmo-service/`）・グラッドキューブ（`llmoa.ai/consulting/`。10/30 と同じく AEO 表記なし）、プエンテ・Onono・アムール（既出）
+- `--new` → keep・reject・facts → `--only` dry 差分0。全社一括 dry は実施せず
+- 他セッションの未追跡記事があるため HEAD の worktree（/tmp/tox1121/wt）でビルド。precheck ✅ 218頁・計測リンク 0→0・`__next*.txt` 0。表示テキストの差分は新ページと一覧・件数・「その他の掲載企業」のみ。source `3eb0dc1` → deploy `e78994ef`
+
 ### 2026-11-22（12:00 成長ルーチン）バクリ・メディアリーチの冒頭（10日明け）
 - **GSC（10/23〜11/19）**: `/company/bakuri/`「llmo対策プロ バクリ株式会社」1,745@4.9c0・「aio対策llmoバクリ株式会社」1,567@6.3c1・「llmo対策 バクリ株式会社 コンサルティング」46@10.7／`/company/mediareach/`「メディアリーチ」26@16.0・「株式会社メディアリーチ」23@17.2。11/13 以降の変更なし（git log で確認）
 - **バクリ**: title「バクリ株式会社のAIO対策・LLMOコンサルティングとは｜料金 月額30万円〜・支援内容・事例」、h1・description（法人番号・「LLMO対策プロ」は公式に無い名称である旨を表で再確認）。表の順を サービス名→料金→支援内容→事業内容→所在地/法人番号→事例→特徴→ChatGPT広告→取引先→流れ に。追加＝料金プランの内訳（戦略設計・内部実装・外部施策・内製化）・トライアルは1ヶ月で完了／公式の「競合比較表」（CMO・広報視点・内部×外部・R&D保有・完全移植型。同社の自己評価と明記）／ChatGPT広告の運用支援（/gptlp/chatgpt-ad-lp.html：配信予算 月30万円〜目安・配信手数料 配信費の20%・最低3ヶ月・税別）／国税庁の法人番号指定 2022-06-27・2025-07-01 株式会社ニコラシステム吸収合併。公式の所在地は神宮前のまま（国税庁は 9/15 に新宿区納戸町へ変更）
@@ -585,3 +595,15 @@
 - **料金欄（実際に食い違い）**: 根拠の `/blog/servicelist/llmo-consulting/` は `/service/llmo-consulting/` へ 301 で、ページが作り替わっていた。現行は LLMO無料診断・トライアル 3ヶ月30万円（一括）・コンサル 月額30万円〜・運用代行 月額50万円〜で、旧 priceNote の「LLMO診断プラン 15万円」「最短3ヶ月」「FAQ の6か月・SEO＋LLMO 月80万円」「税別」はいずれも無い → priceNote を現行値に書き直し（税込・税別の記載なし／掲載ページと確認日）、priceSource と llmo の根拠を新URLに（category-keep・service-facts の両方）。`--rescore --dry --only W-ENDLESS` 差分0
 - ⚠️ **AEO の根拠が消えた**: 新ページ・トップ・`/service/` のいずれにも「AEO」の語がない（11/30 確認）。AEO から外すと AEO 46→45 社になるため判断待ちとして aeo の根拠（旧URL）は未変更
 - HEAD の worktree（/tmp/tox1130/wt）でビルド。precheck ✅ 235頁・計測リンク 0→0。表示テキストの差分は `/company/w-endless/` のみ。source `52d3ca8` → deploy `98ef5c6b4`（09:28 push → 09:54 反映・本番 ?cb= で代表者・設立・「LLMO無料診断」あり、旧「LLMO診断プラン 15万円」「月額80万円」「いずれも税別」0件・sitemap 235）。Indexing は枠切れ（0/55）のため sitemap 再送（成功1）
+
+### 2026-12-01（夕）書き写しページ点検（thin-audit）🚨 → 会社ページ64頁を noindex
+- 新ルーチン thin-audit（~/.openclaw/workspace/thin-audit/・毎朝6:20）で company/ 型が中央値224字（300字未満）＝🚨。127頁を全数測定し 300字未満 64頁を `data/company-noindex.json` に列挙 → `app/company/[slug]/page.tsx` で robots noindex,follow・`scripts/generate-sitemap.mjs` で sitemap から除外（sitemap 234→171）。ページ・内部リンクは残す
+- company-facts 登録や事業内容の答えを足して300字以上になった会社は、company-noindex.json から外す（翌朝の点検で確認）
+- out: company 127・noindex 64・不一致0・precheck 全項目OK。source c1baf89・deploy f480fb95d
+
+### 2026-12-02（朝）FRONTEO を company-facts に登録 → noindex から外す（127頁中 index 64頁）
+- 対象選び：12/1 の noindex 64社を、12/1 の物差し（thin_audit.py の page_segments を deploy 済み HTML の company 127頁に当て、127頁の3割＝38頁以上に出る文を共通文として除く。測定スクリプト `/tmp/tox1202/measure.py`）で測り直し、300字に最も近く company-facts 未登録の **fronteo（299字）** を選んだ（次点 coomil 291・exawizards 285・lany 283。ecmarketing 289 は登録済み）
+- **company-facts に登録（27社目）**: 公式 `https://www.fronteo.com/corporate/overview/`（12/2 curl）＝設立 2003年8月8日・資本金 915,057千円（2026年6月30日時点 連結）・従業員 272名（2026年3月31日時点 連結）・東証グロース（証券コード 2158）・代表取締役社長 守本 正宏・東京都港区港南2-12-23 明産高浜ビル（受付8階）。mentions は企業概要の本文で AEO・LLMO・GEO・AIO・生成AI すべて 0件で全 false。国税庁 1010401051219「株式会社ＦＲＯＮＴＥＯ」所在地 港区港南２丁目１２番２３号 で一致
+- 固有本文 299→391字 → `data/company-noindex.json` から fronteo を外した（64→63）。out の照合：noindex 63・リストとの不一致0・300字未満で index のページ0・表示テキストの差分は `/company/fronteo/` のみ・sitemap 171→172（追加は /company/fronteo/ のみ）
+- HEAD の worktree（/tmp/tox1202/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 63）。source `633c4ed` → deploy `a982b1a35`（09:25 push → CF ビルドが約31分待ちで 09:56 反映）。本番 ?cb= で /company/fronteo/ に robots 指定なし（index）・設立/従業員数/上場/代表者の行あり、sitemap 172（fronteo 1件）、noindex 側（例 admano）は noindex,follow のまま
+- 次の候補（300字まで残り少ない順・company-facts 未登録）: coomil 291・exawizards 285・lany 283・idealroute 282・bankluck-japan 276
