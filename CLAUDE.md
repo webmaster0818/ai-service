@@ -607,3 +607,10 @@
 - 固有本文 299→391字 → `data/company-noindex.json` から fronteo を外した（64→63）。out の照合：noindex 63・リストとの不一致0・300字未満で index のページ0・表示テキストの差分は `/company/fronteo/` のみ・sitemap 171→172（追加は /company/fronteo/ のみ）
 - HEAD の worktree（/tmp/tox1202/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 63）。source `633c4ed` → deploy `a982b1a35`（09:25 push → CF ビルドが約31分待ちで 09:56 反映）。本番 ?cb= で /company/fronteo/ に robots 指定なし（index）・設立/従業員数/上場/代表者の行あり、sitemap 172（fronteo 1件）、noindex 側（例 admano）は noindex,follow のまま
 - 次の候補（300字まで残り少ない順・company-facts 未登録）: coomil 291・exawizards 285・lany 283・idealroute 282・bankluck-japan 276
+
+### 2026-12-03（朝）クーミル を company-facts に登録 → noindex から外す（127頁中 index 65頁）
+- 対象：12/2 の次点 coomil（291字）。測定は 12/2 と同じ物差し（thin_audit.py の page_segments・127頁の3割＝38頁以上に出る文を除く）。/tmp/tox1202 が消えていたので `/tmp/tox1203/measure.py` を作り直し、deploy 済み HTML で fronteo 391・coomil 291・exawizards 285・lany 283 と 12/2 の値を再現してから使った
+- **company-facts に登録（28社目）**: 公式 `https://coomil.co.jp/company`（12/3 curl）＝設立 2021年7月・資本金 5,000,000円・代表取締役 馬鳥 亮佑・本社 東京都新宿区西新宿6-10-1 新宿オークシティ日土地西新宿ビル 8F。従業員数は公式が「15名体制（社員＋専属パートナー）」でパートナー込みのため employees は空欄。上場の記載なし。mentions（fetch-company-facts.py と同じ会社概要ページ全文・大小区別なし）＝LLMO・AIO・生成AI true／AEO・GEO false。国税庁 1012403004947「クーミル株式会社」所在地 新宿区西新宿６丁目１０番１号新宿オークシティ日土地西新宿ビル８階 で一致（公式の登録番号 T1012403004947 と同じ）
+- 固有本文 291→324字 → company-noindex.json から coomil を外した（63→62）。out の照合：noindex 62・300字未満で index 0・表示テキストの差分は `/company/coomil/` のみ・sitemap 172→173（追加は /company/coomil/ のみ）
+- HEAD の worktree（/tmp/tox1203/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 62）。source `0d136bc` → deploy `7cd2a313d`（09:21 push → 09:38 までに反映）。本番 ?cb= で /company/coomil/ に robots 指定なし（index）・設立/代表者の行あり、sitemap 173（coomil 1件）、exawizards は noindex,follow のまま
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: exawizards 285・lany 283・idealroute 282・bankluck-japan 276
