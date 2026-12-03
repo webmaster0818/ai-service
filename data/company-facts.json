@@ -453,5 +453,22 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-02"
+ },
+ {
+  "name": "クーミル株式会社",
+  "officialUrl": "https://coomil.co.jp/",
+  "infoPageUrl": "https://coomil.co.jp/company",
+  "founded": "2021年7月",
+  "capital": "5,000,000円",
+  "hq": "東京都新宿区西新宿6-10-1 新宿オークシティ日土地西新宿ビル 8F",
+  "representative": "代表取締役 馬鳥 亮佑",
+  "mentions": {
+   "AEO": false,
+   "LLMO": true,
+   "GEO": false,
+   "AIO": true,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-03"
  }
 ]
