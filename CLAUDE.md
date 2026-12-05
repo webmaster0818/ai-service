@@ -614,3 +614,9 @@
 - 固有本文 291→324字 → company-noindex.json から coomil を外した（63→62）。out の照合：noindex 62・300字未満で index 0・表示テキストの差分は `/company/coomil/` のみ・sitemap 172→173（追加は /company/coomil/ のみ）
 - HEAD の worktree（/tmp/tox1203/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 62）。source `0d136bc` → deploy `7cd2a313d`（09:21 push → 09:38 までに反映）。本番 ?cb= で /company/coomil/ に robots 指定なし（index）・設立/代表者の行あり、sitemap 173（coomil 1件）、exawizards は noindex,follow のまま
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: exawizards 285・lany 283・idealroute 282・bankluck-japan 276
+
+### 2026-12-05 朝ルーチン: W-ENDLESS を AEO 対策から外す（11/30 宣言の既定案・46→45社）
+- 公式を今日 curl: トップ・`/service/`・`/service/llmo-consulting/`（旧根拠 `/blog/servicelist/llmo-consulting/` は同ページへ 301）いずれも 200・HTML に「AEO」「アンサーエンジン」0件（11/30 と同じ）→ **AEO から外す**。会社ページ・LLMO は残す
+- `category-keep.json` から aeo を削除・`category-reject.json` に aeo を理由つきで追加・`service-facts.json` の categories を llmo のみに。`--rescore --dry --only W-ENDLESS` 差分0
+- 件数は全て自動（手書きの「46社」なし）: /category/aeo/ title・本文 46→45社・領域3つ以内 23→22／トップ・/data/ の集計（1領域 10→11社・2領域 17→16社 等）／AEO の会社ページ45頁の「同じ領域を掲げている企業 AEO対策（45社）」／/company/w-endless/ は「掲げている領域は1つ（LLMO対策）」＝専業表示に変わった。表示テキストの差分は53頁、sitemap は173のまま（追加・削除なし）
+- HEAD の worktree（/tmp/tox1205/wt）でビルド。precheck ✅ 全項目OK（noindex 62）。source `953380d` → deploy `a2fee98b8`＋`332941f71`（1本目で `git add -u` にしたため新規の layout チャンク・buildManifest が漏れ、2本目で追加。**deploy リポは rsync 後に新規ファイルも add すること**）。09:24 push → 本番反映 10:07（約43分）。本番 ?cb=: /category/aeo/「45社」あり・「46社」0件・W-ENDLESS 0件／トップ「AEO対策 45社」／/company/w-endless/ 200・robots 指定なし・領域「LLMO対策」のみ／sitemap 173
