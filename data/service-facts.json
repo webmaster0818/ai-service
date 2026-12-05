@@ -2687,11 +2687,9 @@
   "name": "株式会社W-ENDLESS",
   "officialUrl": "https://www.w-endless.co.jp/",
   "categories": [
-   "aeo",
    "llmo"
   ],
   "categorySource": {
-   "aeo": "https://www.w-endless.co.jp/blog/servicelist/llmo-consulting/",
    "llmo": "https://www.w-endless.co.jp/service/llmo-consulting/"
   },
   "priceDisclosed": true,
