@@ -620,3 +620,12 @@
 - `category-keep.json` から aeo を削除・`category-reject.json` に aeo を理由つきで追加・`service-facts.json` の categories を llmo のみに。`--rescore --dry --only W-ENDLESS` 差分0
 - 件数は全て自動（手書きの「46社」なし）: /category/aeo/ title・本文 46→45社・領域3つ以内 23→22／トップ・/data/ の集計（1領域 10→11社・2領域 17→16社 等）／AEO の会社ページ45頁の「同じ領域を掲げている企業 AEO対策（45社）」／/company/w-endless/ は「掲げている領域は1つ（LLMO対策）」＝専業表示に変わった。表示テキストの差分は53頁、sitemap は173のまま（追加・削除なし）
 - HEAD の worktree（/tmp/tox1205/wt）でビルド。precheck ✅ 全項目OK（noindex 62）。source `953380d` → deploy `a2fee98b8`＋`332941f71`（1本目で `git add -u` にしたため新規の layout チャンク・buildManifest が漏れ、2本目で追加。**deploy リポは rsync 後に新規ファイルも add すること**）。09:24 push → 本番反映 10:07（約43分）。本番 ?cb=: /category/aeo/「45社」あり・「46社」0件・W-ENDLESS 0件／トップ「AEO対策 45社」／/company/w-endless/ 200・robots 指定なし・領域「LLMO対策」のみ／sitemap 173
+
+### 2026-12-06（朝）エクサウィザーズ を company-facts に登録 → noindex から外す（127頁中 index 66頁）
+- 対象：12/3 の次点 exawizards（285字）。測定は `/tmp/tox1203/measure.py`（12/3 と同じ物差し）
+- **company-facts に登録（29社目）**: 公式 `https://exawizards.com/company/`（12/6 curl・UA 指定なし）＝設立 2016年2月・資本金 52億円（2026年6月末時点）・従業員数 659名（2026年6月末時点）・代表取締役社長CEO 春田 真・〒108-0023 東京都港区芝浦4丁目2−8 住友不動産三田ファーストビル5階。上場（東証グロース・証券コード 4259）は `/ir/stock/overview/` にあるが、ページの出典表示が infoPageUrl 1本のため listing は入れていない。mentions（fetch-company-facts.py と同じ会社概要ページ全文）＝生成AI のみ true（ただし一致はグループ会社 Exa Enterprise AI の事業内容）
+- 料金：`/exabase/`（→ `/exabase/services/` に転送）は 12/6 も「料金、導入に関するご相談はこちらからお問い合わせ」＝非公開のまま。service-facts は未変更
+- 固有本文 285→343字 → company-noindex.json から外した（62→61）。out：noindex 61・300字未満で index 0・sitemap 173→174
+- HEAD の worktree（/tmp/tox1206/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 61）。source `ddf7ee5` → deploy `3f9371fcb`（09:24 push → 09:33 反映）。本番 ?cb=：/company/exawizards/ に noindex なし・設立/従業員数/代表者の行あり、sitemap 174（exawizards 1件）、lany は noindex,follow のまま。Indexing 1本 200
+- trust-audit 12/6 C3「監修者」（/company/f-innovations/）は誤検知：QUERYA（querya.jp・12/6 curl 200）の「統括責任者・監修者 木ノ根 雄志」を出典つきで紹介した文で、当サイトの監修表示ではない。変更なし
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: lany 283・idealroute 282・bankluck-japan 276
