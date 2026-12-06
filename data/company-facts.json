@@ -470,5 +470,23 @@
    "生成AI": true
   },
   "checkedAt": "2026-12-03"
+ },
+ {
+  "name": "株式会社エクサウィザーズ",
+  "officialUrl": "https://exawizards.com/",
+  "infoPageUrl": "https://exawizards.com/company/",
+  "founded": "2016年2月",
+  "capital": "52億円（2026年6月末時点）",
+  "employees": "659名（2026年6月末時点）",
+  "hq": "東京都港区芝浦4丁目2−8 住友不動産三田ファーストビル5階",
+  "representative": "代表取締役社長CEO 春田 真",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-06"
  }
 ]
