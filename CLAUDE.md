@@ -629,3 +629,10 @@
 - HEAD の worktree（/tmp/tox1206/wt）でビルド。precheck ✅ 全項目OK（235頁・noindex 61）。source `ddf7ee5` → deploy `3f9371fcb`（09:24 push → 09:33 反映）。本番 ?cb=：/company/exawizards/ に noindex なし・設立/従業員数/代表者の行あり、sitemap 174（exawizards 1件）、lany は noindex,follow のまま。Indexing 1本 200
 - trust-audit 12/6 C3「監修者」（/company/f-innovations/）は誤検知：QUERYA（querya.jp・12/6 curl 200）の「統括責任者・監修者 木ノ根 雄志」を出典つきで紹介した文で、当サイトの監修表示ではない。変更なし
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: lany 283・idealroute 282・bankluck-japan 276
+
+### 2026-12-07（朝）LANY・アイディルート を company-facts に登録 → noindex から外す（127頁中 index 68頁）
+- 対象：12/6 の次点 lany（283字）・idealroute（282字）。測定は `/tmp/tox1203/measure.py`（12/3 と同じ物差し）
+- **company-facts に登録（30・31社目）**（12/7 curl・UA 指定なし）: LANY `https://www.lany.co.jp/company`＝設立 2020年10月9日・資本金 10,000,000円・代表取締役 竹内 渓太・東京都渋谷区千駄ヶ谷5-27-5 リンクスクエア新宿16F WeWork内（従業員数・上場の記載なし）。mentions（fetch-company-facts.py の flatten＋同じ判定）＝LLMO のみ true（一致はページ共通メニューの「LLMOコンサルティング」等）。アイディルート `https://idealroute.jp/company/about/`＝設立 2016年4月1日・資本金 7,300万円・従業員数 170名（2026年4月1日現在）・代表取締役社長 金内 忍・東京都千代田区神田須田町1-3-33 Bizflex神田12F。mentions 全 false。国税庁の照合は未実施
+- 固有本文 lany 283→319・idealroute 282→340 → company-noindex.json から外した（61→59）。out：noindex 59・300字未満で index 0・表示テキストの差分は2頁のみ・sitemap 174→176
+- HEAD の worktree（/tmp/tox1207/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（235頁・noindex 59）。source `d2fc67d` → deploy `fc911637c`（09:19 push → 09:20 反映）。本番 ?cb=：2頁とも robots 指定なし・設立/代表者の行あり、sitemap 176、bankluck-japan は noindex,follow のまま。Indexing は枠切れ（0/55）→ sitemap 再送信
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: bankluck-japan 276・bozup 271・makutane / citadel-ai / chillstack 270
