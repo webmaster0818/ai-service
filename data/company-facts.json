@@ -488,5 +488,40 @@
    "生成AI": true
   },
   "checkedAt": "2026-12-06"
+ },
+ {
+  "name": "株式会社LANY",
+  "officialUrl": "https://www.lany.co.jp/",
+  "infoPageUrl": "https://www.lany.co.jp/company",
+  "founded": "2020年10月9日",
+  "capital": "10,000,000円",
+  "hq": "東京都渋谷区千駄ヶ谷5-27-5 リンクスクエア新宿16F WeWork内",
+  "representative": "代表取締役 竹内 渓太",
+  "mentions": {
+   "AEO": false,
+   "LLMO": true,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-07"
+ },
+ {
+  "name": "アイディルートコンサルティング株式会社",
+  "officialUrl": "https://idealroute.jp/",
+  "infoPageUrl": "https://idealroute.jp/company/about/",
+  "founded": "2016年4月1日",
+  "capital": "7,300万円",
+  "employees": "170名（2026年4月1日現在）",
+  "hq": "東京都千代田区神田須田町1-3-33 Bizflex神田12F",
+  "representative": "代表取締役社長 金内 忍",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-07"
  }
 ]
