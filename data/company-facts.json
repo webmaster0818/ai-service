@@ -523,5 +523,21 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-07"
+ },
+ {
+  "name": "株式会社ChillStack",
+  "officialUrl": "https://chillstack.com/",
+  "infoPageUrl": "https://chillstack.com/company",
+  "founded": "2018年11月（創業）",
+  "hq": "〒151-0051 東京都渋谷区千駄ヶ谷5丁目18番20号 代々木フォレストビル 2F",
+  "representative": "代表取締役 CEO 伊東 道明",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-08"
  }
 ]
