@@ -636,3 +636,10 @@
 - 固有本文 lany 283→319・idealroute 282→340 → company-noindex.json から外した（61→59）。out：noindex 59・300字未満で index 0・表示テキストの差分は2頁のみ・sitemap 174→176
 - HEAD の worktree（/tmp/tox1207/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（235頁・noindex 59）。source `d2fc67d` → deploy `fc911637c`（09:19 push → 09:20 反映）。本番 ?cb=：2頁とも robots 指定なし・設立/代表者の行あり、sitemap 176、bankluck-japan は noindex,follow のまま。Indexing は枠切れ（0/55）→ sitemap 再送信
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: bankluck-japan 276・bozup 271・makutane / citadel-ai / chillstack 270
+
+### 2026-12-08（朝）ChillStack を company-facts に登録 → noindex から外す（127頁中 index 69頁）
+- 指示の bankluck-japan（276字）・bozup（271字）は **company-facts 登録済み**（BLJ 11/17・BOZUP 11/12。12/7 の「未登録」は誤り）。公式会社概要（12/8 curl）も 社名・設立・所在地・代表のみで資本金・従業員数の記載なし＝company-facts では300字に届かない → 未登録の次点 **chillstack（270字）** を対象にした（makutane 270 も登録済み）
+- **company-facts に登録（32社目）**: 公式 `https://chillstack.com/company`（12/8 curl・UA 指定なし）＝創業 2018年11月・代表取締役 CEO 伊東 道明・〒151-0051 東京都渋谷区千駄ヶ谷5丁目18番20号 代々木フォレストビル 2F（資本金・従業員数・上場の記載なし）。mentions（flatten＋同じ判定）全 false。国税庁の照合は未実施
+- 固有本文 270→312字（測定 `/tmp/tox1208/measure.py`＝page_segments・127頁の3割以上に出る文を除外・空白込み）→ noindex 59→58。out：noindex 58・リストとの不一致0・表示テキストの差分は `/company/chillstack/` のみ・sitemap 176→177
+- HEAD の worktree（/tmp/tox1208/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK。source `ae81dd7` → deploy `11c0e8093`（09:25 push → 09:38 反映）。本番 ?cb=：robots 指定なし・設立/代表者の行あり、sitemap 177、citadel-ai は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信 204
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: citadel-ai 270・alivecast 265・avilen 257。登録済みで300字未満の ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270 は company-facts では上がらない（事業内容の答え＝company-summary は title が変わるので判断待ち）
