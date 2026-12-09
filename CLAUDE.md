@@ -643,3 +643,9 @@
 - 固有本文 270→312字（測定 `/tmp/tox1208/measure.py`＝page_segments・127頁の3割以上に出る文を除外・空白込み）→ noindex 59→58。out：noindex 58・リストとの不一致0・表示テキストの差分は `/company/chillstack/` のみ・sitemap 176→177
 - HEAD の worktree（/tmp/tox1208/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK。source `ae81dd7` → deploy `11c0e8093`（09:25 push → 09:38 反映）。本番 ?cb=：robots 指定なし・設立/代表者の行あり、sitemap 177、citadel-ai は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信 204
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: citadel-ai 270・alivecast 265・avilen 257。登録済みで300字未満の ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270 は company-facts では上がらない（事業内容の答え＝company-summary は title が変わるので判断待ち）
+
+### 2026-12-09（朝）Citadel AI を company-facts に登録 → noindex から外す（127頁中 index 70頁）
+- **company-facts に登録（33社目）**: 公式 `https://citadel-ai.com/ja/company/`（12/9 curl・UA 指定なし）＝設立 2020年12月10日・代表取締役 小林裕宜・本社 東京都文京区（資本金・従業員数・上場の記載なし）。mentions（flatten＋同じ判定）＝生成AI のみ true（会社紹介本文「NEDO事業における『生成AI実践ガイドと企業事例集』」・製品説明 Citadel Radar）。国税庁の照合は未実施
+- 固有本文 270→307字（`/tmp/tox1209/measure.py`）→ noindex 58→57。out：表示テキストの差分は `/company/citadel-ai/` のみ・sitemap 177→178
+- HEAD の worktree（/tmp/tox1209/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK。source `1fd7b7d` → deploy `d1f679b6f`（09:18 push → 09:21 反映）。本番 ?cb=：robots 指定なし・設立/代表者の行あり、sitemap 178、alivecast は noindex,follow のまま。Indexing は 429 → sitemap 再送信
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: alivecast 265・avilen 257・deloitte 255
