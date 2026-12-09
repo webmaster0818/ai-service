@@ -539,5 +539,21 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-08"
+ },
+ {
+  "name": "株式会社Citadel AI",
+  "officialUrl": "https://citadel-ai.com/ja/",
+  "infoPageUrl": "https://citadel-ai.com/ja/company/",
+  "founded": "2020年12月10日",
+  "hq": "東京都文京区",
+  "representative": "代表取締役 小林 裕宜",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-09"
  }
 ]
