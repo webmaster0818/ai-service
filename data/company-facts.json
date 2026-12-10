@@ -555,5 +555,39 @@
    "生成AI": true
   },
   "checkedAt": "2026-12-09"
+ },
+ {
+  "name": "株式会社AliveCast",
+  "officialUrl": "https://alivecast.co.jp/",
+  "infoPageUrl": "https://alivecast.co.jp/page/company.html",
+  "founded": "2005年8月17日",
+  "capital": "500万円",
+  "hq": "〒812-0014 福岡県福岡市博多区比恵町1-18 東カン福岡第二ビル3F",
+  "representative": "代表取締役 中村 理",
+  "mentions": {
+   "AEO": true,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "name": "株式会社AVILEN",
+  "officialUrl": "https://avilen.co.jp/",
+  "infoPageUrl": "https://avilen.jp/company/profile/",
+  "employees": "連結86名（2026年9月末時点・アルバイト除く）",
+  "listing": "東京証券取引所 グロース市場（証券コード：5591）",
+  "hq": "〒103-0002 東京都中央区日本橋馬喰町2-3-3 秋葉原ファーストスクエア9階",
+  "representative": "代表取締役 高橋 光太郎",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-10"
  }
 ]
