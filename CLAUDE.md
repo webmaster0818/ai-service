@@ -649,3 +649,9 @@
 - 固有本文 270→307字（`/tmp/tox1209/measure.py`）→ noindex 58→57。out：表示テキストの差分は `/company/citadel-ai/` のみ・sitemap 177→178
 - HEAD の worktree（/tmp/tox1209/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK。source `1fd7b7d` → deploy `d1f679b6f`（09:18 push → 09:21 反映）。本番 ?cb=：robots 指定なし・設立/代表者の行あり、sitemap 178、alivecast は noindex,follow のまま。Indexing は 429 → sitemap 再送信
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: alivecast 265・avilen 257・deloitte 255
+
+### 2026-12-10（朝）AliveCast・AVILEN を company-facts に登録 → noindex から外す（127頁中 index 72頁）
+- **company-facts に登録（34・35社目）**（12/10 curl・UA 指定なし）: AliveCast `https://alivecast.co.jp/page/company.html`＝設立 2005年8月17日・資本金 500万円・代表取締役 中村 理・〒812-0014 福岡県福岡市博多区比恵町1-18 東カン福岡第二ビル3F。mentions（flatten＋同じ判定）＝AEO のみ true（一致はページ共通メニュー「AEO対応」）。AVILEN `https://avilen.jp/company/profile/`（avilen.co.jp から 301）＝東証グロース（証券コード 5591）・代表取締役 高橋 光太郎・従業員 連結86名（2026年9月末時点・アルバイト除く）・〒103-0002 東京都中央区日本橋馬喰町2-3-3 秋葉原ファーストスクエア9階（設立・資本金の記載なし）。mentions＝生成AI のみ true（事業内容「生成AI等をはじめとした…」）。国税庁の照合は未実施
+- 固有本文 alivecast 265→300（ちょうど閾値。thin_audit は 300字「未満」が対象）・avilen 257→340（`/tmp/tox1210/measure.py`）→ noindex 57→55。out：sitemap 178→180（追加は2頁のみ）・index.html 一覧は deploy と同一
+- HEAD の worktree（/tmp/tox1210/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（235頁・noindex 55）。source `6f50148` → deploy `c7adeb354`（約3分で反映）。本番 ?cb=：2頁とも robots 指定なし・設立/上場/従業員数/代表者の行あり、sitemap 180、deloitte は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: deloitte 255。alivecast は 300 ちょうどなので、ページ共通文の変更で 300 を割ったら翌朝の点検で再び noindex 候補になる
