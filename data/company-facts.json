@@ -589,5 +589,21 @@
    "生成AI": true
   },
   "checkedAt": "2026-12-10"
+ },
+ {
+  "name": "合同会社デロイト トーマツ",
+  "officialUrl": "https://www.deloitte.com/jp/ja/about/group/deloitte-tohmatsu-llc.html",
+  "infoPageUrl": "https://www.deloitte.com/jp/ja/about/group/deloitte-tohmatsu-llc.html",
+  "founded": "2025年12月（発足）",
+  "employees": "約12,000名（人員数・子会社含む）",
+  "representative": "代表執行役 長川 知太郎・代表執行役 鹿山 真吾",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-11"
  }
 ]
