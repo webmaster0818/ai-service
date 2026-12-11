@@ -655,3 +655,9 @@
 - 固有本文 alivecast 265→300（ちょうど閾値。thin_audit は 300字「未満」が対象）・avilen 257→340（`/tmp/tox1210/measure.py`）→ noindex 57→55。out：sitemap 178→180（追加は2頁のみ）・index.html 一覧は deploy と同一
 - HEAD の worktree（/tmp/tox1210/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（235頁・noindex 55）。source `6f50148` → deploy `c7adeb354`（約3分で反映）。本番 ?cb=：2頁とも robots 指定なし・設立/上場/従業員数/代表者の行あり、sitemap 180、deloitte は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: deloitte 255。alivecast は 300 ちょうどなので、ページ共通文の変更で 300 を割ったら翌朝の点検で再び noindex 候補になる
+
+### 2026-12-11（朝）デロイト トーマツ を company-facts に登録 → noindex から外す（127頁中 index 73頁）
+- **company-facts に登録（36社目）**: 公式 `https://www.deloitte.com/jp/ja/about/group/deloitte-tohmatsu-llc.html`（12/11 curl・UA 指定なし・200）の「法人概要」＝発足年月 2025年12月・代表執行役 長川 知太郎／代表執行役 鹿山 真吾・人員数（子会社含む）約12,000名。founded は「2025年12月（発足）」、employees は「約12,000名（人員数・子会社含む）」と公式の語を併記。拠点は複数（丸の内二重橋ビルディングほか）で本社の表記がないため hq は入れていない。資本金・上場の記載なし。mentions（fetch-company-facts.py の flatten＋同じ判定）全 false。国税庁の照合は未実施
+- 固有本文 255→330字（`/tmp/tox1210/measure.py`）→ noindex 55→54。out：表示テキストの差分は `/company/deloitte/` のみ・sitemap 181→182（追加は deloitte のみ）
+- HEAD の worktree（/tmp/tox1211/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（236頁・noindex 54）。source `5a88a13` → deploy `40c2387b9`（10:19 push → 10:25 反映。直後に news 10時の deploy `29d7f40a2` が重なったが deloitte の変更は残っている）。本番 ?cb=：robots 指定なし・設立/従業員数/代表者の行あり、sitemap 183（deloitte 1件）。Indexing 1本 200
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: shift-ai 255・gixo 254・lightblue-tech 253。登録済みで300字未満の ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270 は判断待ち（要約表追加 A／noindex のまま B）
