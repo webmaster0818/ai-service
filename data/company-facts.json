@@ -605,5 +605,58 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-11"
+ },
+ {
+  "name": "株式会社SHIFT AI",
+  "officialUrl": "https://shift-ai.co.jp/",
+  "infoPageUrl": "https://shift-ai.co.jp/corp/company/",
+  "founded": "2022年03月18日",
+  "capital": "8,300万(資本準備金含む)",
+  "hq": "〒150-0002 東京都渋谷区渋谷2丁目24-12 渋谷スクランブルスクエア",
+  "representative": "代表 木内 翔大",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-12"
+ },
+ {
+  "name": "株式会社ギックス",
+  "officialUrl": "https://www.gixo.jp/",
+  "infoPageUrl": "https://www.gixo.jp/company/",
+  "founded": "2012年12月12日",
+  "capital": "292,867千円（2026年9月末時点）",
+  "listing": "東京証券取引所グロース市場（証券コード：9219）",
+  "hq": "〒108-0073 東京都港区三田1-4-28 三田国際ビル 11F",
+  "representative": "代表取締役CEO 網野 知博・代表取締役COO 花谷 慎太郎",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-12"
+ },
+ {
+  "name": "株式会社Lightblue",
+  "officialUrl": "https://www.lightblue-tech.com/",
+  "infoPageUrl": "https://www.lightblue-tech.com/about/",
+  "founded": "2018年1月",
+  "capital": "79,252,819円",
+  "employees": "38名",
+  "hq": "〒100-0004 東京都千代田区大手町1-7-2 東京サンケイビル 17階",
+  "representative": "代表取締役 園田 亜斗夢",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-12"
  }
 ]
