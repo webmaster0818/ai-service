@@ -661,3 +661,10 @@
 - 固有本文 255→330字（`/tmp/tox1210/measure.py`）→ noindex 55→54。out：表示テキストの差分は `/company/deloitte/` のみ・sitemap 181→182（追加は deloitte のみ）
 - HEAD の worktree（/tmp/tox1211/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（236頁・noindex 54）。source `5a88a13` → deploy `40c2387b9`（10:19 push → 10:25 反映。直後に news 10時の deploy `29d7f40a2` が重なったが deloitte の変更は残っている）。本番 ?cb=：robots 指定なし・設立/従業員数/代表者の行あり、sitemap 183（deloitte 1件）。Indexing 1本 200
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: shift-ai 255・gixo 254・lightblue-tech 253。登録済みで300字未満の ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270 は判断待ち（要約表追加 A／noindex のまま B）
+
+### 2026-12-12（朝）ギックス を company-facts に登録 → noindex から外す（127頁中 index 74頁）／SHIFT AI・Lightblue は登録のみ
+- **company-facts に登録（37〜39社目）**（12/12 curl・UA 指定なし・すべて 200）: SHIFT AI `https://shift-ai.co.jp/corp/company/`（/company から 301）＝設立 2022年03月18日・資本金 8,300万(資本準備金含む)・代表 木内 翔大・〒150-0002 東京都渋谷区渋谷2丁目24-12 渋谷スクランブルスクエア（従業員数・上場の記載なし）。mentions（flatten＋同じ判定）＝生成AI のみ true（代表が「一般社団法人生成AI活用普及協会（GUGA）」協議員という本文）。ギックス `https://www.gixo.jp/company/`＝設立 2012年12月12日・資本金 292,867千円（2026年9月末時点）・東証グロース（証券コード 9219）・代表取締役CEO 網野 知博・代表取締役COO 花谷 慎太郎・〒108-0073 東京都港区三田1-4-28 三田国際ビル 11F。mentions 全 false。Lightblue `https://www.lightblue-tech.com/about/`＝設立日 2018年1月・資本金 79,252,819円・従業員数 38名（時点の記載なし）・代表取締役 園田 亜斗夢・〒100-0004 東京都千代田区大手町1-7-2 東京サンケイビル 17階。mentions 全 false。国税庁の照合は未実施。fetch-company-facts.py は偽 UA を使うため実行せず、手で登録
+- 固有本文（`/tmp/tox1212/measure.py`＝12/10 と同じ物差し）: gixo 254→338・shift-ai 255→289・lightblue-tech 253→295。**300字に届いたのは gixo のみ** → company-noindex.json から gixo だけを外した（54→53）。shift-ai・lightblue-tech は表示に出るのが 設立・代表者（＋従業員数）だけで300字未満のため noindex のまま（水増しはしない）
+- HEAD の worktree（/tmp/tox1212/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 53）。表示テキストの差分は company 3頁のみ・sitemap 187→188（追加は /company/gixo/ のみ）。source `3085b28`・`9f5719e` → deploy `ff1ce8a2d`
+- 300字未満4社（ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270）は既定案B＝noindex のまま（変更なし・記録のみ。12/11 宣言 1580754177187909674）
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: skillupai 237・fabercompany 235。登録済みで300字未満は ecmarketing 289・shift-ai 289・lightblue-tech 295・bankluck-japan 276・bozup 271・makutane 270
