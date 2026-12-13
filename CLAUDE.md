@@ -668,3 +668,10 @@
 - HEAD の worktree（/tmp/tox1212/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 53）。表示テキストの差分は company 3頁のみ・sitemap 187→188（追加は /company/gixo/ のみ）。source `3085b28`・`9f5719e` → deploy `ff1ce8a2d`
 - 300字未満4社（ecmarketing 289・bankluck-japan 276・bozup 271・makutane 270）は既定案B＝noindex のまま（変更なし・記録のみ。12/11 宣言 1580754177187909674）
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: skillupai 237・fabercompany 235。登録済みで300字未満は ecmarketing 289・shift-ai 289・lightblue-tech 295・bankluck-japan 276・bozup 271・makutane 270
+
+### 2026-12-13（朝）Beyont（スキルアップAI）を company-facts に登録 → noindex から外す（127頁中 index 75頁）
+- **company-facts に登録（40社目）**: 公式 `https://beyont.jp/company/outline/`（www.skillupai.com/company/ から 301・12/13 curl・UA 指定なし・200）＝設立 2018年5月1日・資本金 1億2,300万円（資本準備金含む）・役員・社員数（連結）96名（2026年12月現在）・代表取締役社長兼CEO 田原 眞一・〒101-0051 東京都千代田区神田神保町2丁目40-5。上場は `https://beyont.jp/ir/stock/situation/`（株式基本情報）＝東京証券取引所 グロース市場・証券コード 674A。mentions（flatten＋同じ判定・会社概要ページ）全 false。国税庁の照合は未実施。fetch-company-facts.py は偽 UA のため実行せず手で登録
+- 固有本文 skillupai 237→328字（`/tmp/tox1213/measure.py`＝12/10 と同じ物差し）→ company-noindex.json から外した（53→52）。out：表示テキストの差分は `/company/skillupai/` のみ・sitemap 192→193・計測リンク 0→0
+- ⚠️ 物差しの副作用: facts 登録が39頁になり、ラベル「会社情報の出典：」が127頁の30%（38.1）を超えて共通文扱いになった → facts 登録済みの全社が一律 −8字。index 中の alivecast 300→292・tabilife 307→299・citadel-ai 307→299 が300字を割る（ページの中身は不変）。翌朝の点検で noindex 候補に出る見込み＝判断待ち（物差しの問題として index 維持 A／noindex に戻す B）
+- HEAD の worktree（/tmp/tox1213/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（245頁・noindex 52）。source `b68cc3d` → deploy `52585e1f9`（09:28 push → 09:42 反映）。本番 ?cb=：robots 指定なし・674A の行あり、sitemap 193（skillupai 1件）、fabercompany は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227・pkshatech 226（上場社は上場・従業員の行で +80 前後が見込める）
