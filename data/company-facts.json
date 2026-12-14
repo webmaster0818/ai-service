@@ -677,5 +677,22 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-13"
+ },
+ {
+  "name": "株式会社PKSHA Technology",
+  "officialUrl": "https://www.pkshatech.com/",
+  "infoPageUrl": "https://www.pkshatech.com/company/about/",
+  "founded": "2012年10月（株式会社AppReSearchとして設立）",
+  "listing": "東京証券取引所プライム市場（証券コード：3993）",
+  "hq": "〒113-0033 東京都文京区本郷 2-35-10 本郷瀬川ビル 4F",
+  "representative": "代表取締役 上野山 勝也",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": false,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-14"
  }
 ]
