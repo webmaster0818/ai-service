@@ -675,3 +675,11 @@
 - ⚠️ 物差しの副作用: facts 登録が39頁になり、ラベル「会社情報の出典：」が127頁の30%（38.1）を超えて共通文扱いになった → facts 登録済みの全社が一律 −8字。index 中の alivecast 300→292・tabilife 307→299・citadel-ai 307→299 が300字を割る（ページの中身は不変）。翌朝の点検で noindex 候補に出る見込み＝判断待ち（物差しの問題として index 維持 A／noindex に戻す B）
 - HEAD の worktree（/tmp/tox1213/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（245頁・noindex 52）。source `b68cc3d` → deploy `52585e1f9`（09:28 push → 09:42 反映）。本番 ?cb=：robots 指定なし・674A の行あり、sitemap 193（skillupai 1件）、fabercompany は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227・pkshatech 226（上場社は上場・従業員の行で +80 前後が見込める）
+
+### 2026-12-14（朝）PKSHA Technology を company-facts に登録 → noindex から外す（127頁中 index 76頁）
+- 12/13 の次候補4社（fabercompany 235・karakuri 231・primenumber 227・pkshatech 226）のうち、上場社で公式に載る項目が多い pkshatech を選んだ
+- **company-facts に登録（41社目）**（12/14 curl・UA 指定なし・すべて 200）: 会社概要 `https://www.pkshatech.com/company/about/`＝代表者 代表取締役 上野山 勝也・所在地 〒113-0033 東京都文京区本郷 2-35-10 本郷瀬川ビル 4F（設立・資本金・従業員数の記載なし）。設立は沿革 `/company/history/`「2012年10月 … 株式会社AppReSearchを設立」→ founded「2012年10月（株式会社AppReSearchとして設立）」。上場は `/ir/stock/`「証券コード 3993 上場証券取引所 東京証券取引所プライム」（`/ir/faq/` に 2024年9月27日プライム市場へ変更）。従業員数は公式の会社概要・IR 頁に見当たらず入れていない。mentions（flatten＋同じ判定・会社概要ページ）全 false。国税庁の照合は未実施。fetch-company-facts.py は偽 UA のため実行せず手で登録
+- 固有本文 pkshatech 226→303字（`/tmp/tox1214/measure.py`＝12/10 と同じ物差し）→ company-noindex.json から外した（52→51）。他社の値は不変（alivecast 292・tabilife 299・citadel-ai 299 は判断待ちのまま）。out：表示テキストの差分は `/company/pkshatech/` のみ・sitemap 197→198・計測リンク 0→0
+- HEAD の worktree（/tmp/tox1214/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（249頁・noindex 51）。source `c790a9d` → deploy `3a013d586`（09:27 push → 09:41 反映）。本番 ?cb=：robots 指定なし・3993 の行あり、sitemap 198（pkshatech 1件）、fabercompany は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 点検 trust-audit 12/14 C3「監修者」（/company/f-innovations/）は誤検知：QUERYA（querya.jp・12/14 curl 200 で「統括責任者・監修者」「株式会社ファーストイノベーションが運営する」を確認）を出典つきで紹介した文で、当サイトの監修表示ではない。変更なし
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227（いずれも非上場＝設立・代表者だけでは300字に届かない見込み）・nttdata 221・ey 217
