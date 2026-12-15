@@ -683,3 +683,9 @@
 - HEAD の worktree（/tmp/tox1214/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（249頁・noindex 51）。source `c790a9d` → deploy `3a013d586`（09:27 push → 09:41 反映）。本番 ?cb=：robots 指定なし・3993 の行あり、sitemap 198（pkshatech 1件）、fabercompany は noindex,follow のまま。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 点検 trust-audit 12/14 C3「監修者」（/company/f-innovations/）は誤検知：QUERYA（querya.jp・12/14 curl 200 で「統括責任者・監修者」「株式会社ファーストイノベーションが運営する」を確認）を出典つきで紹介した文で、当サイトの監修表示ではない。変更なし
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227（いずれも非上場＝設立・代表者だけでは300字に届かない見込み）・nttdata 221・ey 217
+
+### 2026-12-15（朝）EYストラテジー・アンド・コンサルティング を company-facts に登録 → noindex から外す（127頁中 index 77頁）／NTTデータは登録のみ
+- **company-facts に登録（42・43社目）**（12/15 curl・UA 指定なし・200）: NTTデータ `https://www.nttdata.com/jp/ja/about-us/profile/`＝設立 2022年11月1日・資本金 1,000百万円（2023年11月1日現在）・代表取締役社長 鈴木 正範・〒135-6033 東京都江東区豊洲3-3-3 豊洲センタービル（従業員数・上場の記載なし）。mentions（flatten＋同じ判定）＝GEO true（フッターの「GeoLite」に一致＝誤一致）・生成AI true（ナビ）。EY `https://www.ey.com/ja_jp/about-us/ey-strategy-and-consulting`＝発足 2020年10月・代表取締役社長 近藤 聡／代表取締役 川口 宏・吉川 聡・伊賀山 真吾・資本金 4億5千万円・人員数 4,429名（2026年5月1日現在）・〒100-0006 東京都千代田区有楽町一丁目1番2号 東京ミッドタウン日比谷 日比谷三井タワー。mentions＝GEO true（「Geostrategic Business Group」に一致＝誤一致）。国税庁の照合は未実施。fetch-company-facts.py は偽 UA のため実行せず手で登録（mentions はその flatten を import して計算）
+- 固有本文（`/tmp/d1215-tox/measure.py`＝12/10 と同じ物差し）: ey 217→311・nttdata 221→251（表示に出るのは 設立・代表者のみ）。ey だけ company-noindex.json から外した（51→50）。nttdata は noindex のまま（水増しはしない。1回目のビルドで両方外して測り、nttdata を戻して再ビルド＝source eeed7aa の件名「51→49」は fa85cbe で訂正）
+- HEAD の worktree（/tmp/d1215-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 50）。表示テキストの差分は company/ey・nttdata の2頁のみ・sitemap 202→203（追加は /company/ey/ のみ）・計測リンク 0。source `fa85cbe` → deploy `5f23c7f21`
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227（非上場・設立と代表者だけでは届かない見込み）。登録済みで300字未満は nttdata 251 が加わった
