@@ -694,5 +694,40 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-14"
+ },
+ {
+  "name": "株式会社NTTデータ",
+  "officialUrl": "https://www.nttdata.com/jp/ja/",
+  "infoPageUrl": "https://www.nttdata.com/jp/ja/about-us/profile/",
+  "founded": "2022年11月1日",
+  "capital": "1,000百万円（2023年11月1日現在）",
+  "hq": "〒135-6033 東京都江東区豊洲3-3-3 豊洲センタービル",
+  "representative": "代表取締役社長 鈴木 正範",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": true,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-15"
+ },
+ {
+  "name": "EYストラテジー・アンド・コンサルティング株式会社",
+  "officialUrl": "https://www.ey.com/ja_jp/about-us/ey-strategy-and-consulting",
+  "infoPageUrl": "https://www.ey.com/ja_jp/about-us/ey-strategy-and-consulting",
+  "founded": "2020年10月（発足）",
+  "capital": "4億5千万円",
+  "employees": "4,429名（人員数・2026年5月1日現在）",
+  "hq": "〒100-0006 東京都千代田区有楽町一丁目1番2号 東京ミッドタウン日比谷 日比谷三井タワー",
+  "representative": "代表取締役社長 近藤 聡・代表取締役 川口 宏・代表取締役 吉川 聡・代表取締役 伊賀山 真吾",
+  "mentions": {
+   "AEO": false,
+   "LLMO": false,
+   "GEO": true,
+   "AIO": false,
+   "生成AI": false
+  },
+  "checkedAt": "2026-12-15"
  }
 ]
