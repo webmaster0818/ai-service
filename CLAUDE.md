@@ -689,3 +689,9 @@
 - 固有本文（`/tmp/d1215-tox/measure.py`＝12/10 と同じ物差し）: ey 217→311・nttdata 221→251（表示に出るのは 設立・代表者のみ）。ey だけ company-noindex.json から外した（51→50）。nttdata は noindex のまま（水増しはしない。1回目のビルドで両方外して測り、nttdata を戻して再ビルド＝source eeed7aa の件名「51→49」は fa85cbe で訂正）
 - HEAD の worktree（/tmp/d1215-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 50）。表示テキストの差分は company/ey・nttdata の2頁のみ・sitemap 202→203（追加は /company/ey/ のみ）・計測リンク 0。source `fa85cbe` → deploy `5f23c7f21`
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: fabercompany 235・karakuri 231・primenumber 227（非上場・設立と代表者だけでは届かない見込み）。登録済みで300字未満は nttdata 251 が加わった
+
+### 2026-12-17（朝）Faber Company を company-facts に登録 → noindex から外す（127頁中 index 78頁）
+- **company-facts に登録（44社目）**: 公式 `https://www.fabercompany.co.jp/company/outline/`（12/17 curl・UA 指定なし・200）＝上場 東京証券取引所スタンダード市場（証券コード：220A）・設立 2005年10月24日・資本金 1億円・従業員数 80名（2025年9月末）・代表取締役 稲次正樹／代表取締役執行役員Founder 古澤暢央・東京本社 〒105-6923 東京都港区虎ノ門4-1-1 神谷町トラストタワー23F（受付）。mentions（fetch-company-facts.py の flatten＋同じ判定）＝LLMO・GEO・生成AI true（ナビの「GEO/LLMO支援」「ミエルカGEO」「生成AI検索で…」＝同社のサービス名で誤一致ではない）。国税庁の照合は未実施
+- 固有本文 fabercompany 235→333字（`/tmp/d1217-tox/measure.py`＝12/10 と同じ物差し・deploy で ey 311・nttdata 251・karakuri 231 を再現してから使用）→ company-noindex.json から外した（50→49）。他社の値は不変（alivecast 292・tabilife 299・citadel-ai 299・nttdata 251）。out：表示テキストの差分は `/company/fabercompany/` のみ・sitemap 211→212（追加は fabercompany のみ）・計測リンク 0
+- HEAD の worktree（/tmp/d1217-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（261頁・noindex 49）。source `e32de55` → deploy `71b8c0248`（09:30 push → CF キュー待ちで 09:56 反映）。本番 ?cb=：robots 指定なし・220A の行あり、sitemap 212（fabercompany 1件）、karakuri は noindex,follow のまま。Indexing 1 200
+- 次の候補（company-facts 未登録・300字まで残り少ない順）: karakuri 231・primenumber 227（非上場）・c3reve 214・go-spiral 210・principle-c 210
