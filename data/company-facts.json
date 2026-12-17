@@ -729,5 +729,24 @@
    "生成AI": false
   },
   "checkedAt": "2026-12-15"
+ },
+ {
+  "name": "株式会社Faber Company",
+  "officialUrl": "https://www.fabercompany.co.jp/",
+  "infoPageUrl": "https://www.fabercompany.co.jp/company/outline/",
+  "founded": "2005年10月24日",
+  "capital": "1億円",
+  "employees": "80名（2025年9月末）",
+  "listing": "東京証券取引所スタンダード市場（証券コード：220A）",
+  "representative": "代表取締役 稲次正樹・代表取締役執行役員Founder 古澤暢央",
+  "hq": "〒105-6923 東京都港区虎ノ門4-1-1 神谷町トラストタワー23F（受付）",
+  "mentions": {
+   "AEO": false,
+   "LLMO": true,
+   "GEO": true,
+   "AIO": false,
+   "生成AI": true
+  },
+  "checkedAt": "2026-12-17"
  }
 ]
