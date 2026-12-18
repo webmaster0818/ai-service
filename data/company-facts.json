@@ -22,8 +22,11 @@
   "officialUrl": "https://speee.jp/",
   "infoPageUrl": "https://speee.jp/company/",
   "founded": "2007年11月29日",
-  "capital": "2,906,030千円（2025年9月30日付）",
-  "listing": "東京証券取引所 スタンダード市場",
+  "capital": "2,996,111千円（2026年9月30日）",
+  "employees": "679名（2026年9月30日）",
+  "listing": "東京証券取引所 スタンダード市場（証券コード：4499）",
+  "representative": "代表取締役 CEO 大塚 英樹",
+  "hq": "〒106-0032 東京都港区六本木3-2-1 六本木グランドタワー35階、39階",
   "mentions": {
    "AEO": false,
    "LLMO": false,
@@ -31,8 +34,7 @@
    "AIO": false,
    "生成AI": false
   },
-  "checkedAt": "2026-08-07",
-  "hq_raw_rejected": "〒106-0032"
+  "checkedAt": "2026-12-18"
  },
  {
   "name": "株式会社CINC",
