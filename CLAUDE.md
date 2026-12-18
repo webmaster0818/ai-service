@@ -695,3 +695,8 @@
 - 固有本文 fabercompany 235→333字（`/tmp/d1217-tox/measure.py`＝12/10 と同じ物差し・deploy で ey 311・nttdata 251・karakuri 231 を再現してから使用）→ company-noindex.json から外した（50→49）。他社の値は不変（alivecast 292・tabilife 299・citadel-ai 299・nttdata 251）。out：表示テキストの差分は `/company/fabercompany/` のみ・sitemap 211→212（追加は fabercompany のみ）・計測リンク 0
 - HEAD の worktree（/tmp/d1217-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（261頁・noindex 49）。source `e32de55` → deploy `71b8c0248`（09:30 push → CF キュー待ちで 09:56 反映）。本番 ?cb=：robots 指定なし・220A の行あり、sitemap 212（fabercompany 1件）、karakuri は noindex,follow のまま。Indexing 1 200
 - 次の候補（company-facts 未登録・300字まで残り少ない順）: karakuri 231・primenumber 227（非上場）・c3reve 214・go-spiral 210・principle-c 210
+
+### 2026-12-18（朝）次の noindex 社の選定 → 300字に届く社なし／Speee の company-facts を公式どおりに更新（noindex のまま）
+- 表示に出る facts は 設立・従業員数・上場・代表者＋出典URL のみ。12/18 公式で材料を取り、deploy の HTML に行を差し込んで同じ物差し（/tmp/d1217-tox/measure.py）で試算: abejainc 191→271（/company/about：設立 2012年9月10日・140名（2026年8月末時点）・代表取締役CEO 岡田 陽介＋上場）、karakuri 231→259（about.karakuri.ai/company/：設立 2016年10月3日・代表取締役 小田 志門）、c3reve 214→242。primenumber は /company が 202（本文なし）。**未登録の noindex 社で300字に届く社は無い**（上場社でも +80 前後・基底が 215 以下）。水増しはしないので noindex 解除は0
+- 代わりに公式と食い違う値: Speee（登録済み・noindex）の資本金 2,906,030千円（2025/9/30）→ 公式 speee.jp/company/（12/18 curl・200）2,996,111千円（2026年9月30日）。あわせて 従業員数 679名（2026年9月30日）・上場に証券コード 4499・代表取締役 CEO 大塚 英樹・所在地を登録。固有本文 215→267 で noindex のまま（49）。out の表示テキスト差分は company/speee のみ。source `169178d` → deploy `85e31cf55`
+- 次の候補なし（facts 登録だけでは届かない）。300字に届かせるには会社ページに事実の節を足す設計判断が要る
