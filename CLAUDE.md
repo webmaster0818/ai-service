@@ -700,3 +700,9 @@
 - 表示に出る facts は 設立・従業員数・上場・代表者＋出典URL のみ。12/18 公式で材料を取り、deploy の HTML に行を差し込んで同じ物差し（/tmp/d1217-tox/measure.py）で試算: abejainc 191→271（/company/about：設立 2012年9月10日・140名（2026年8月末時点）・代表取締役CEO 岡田 陽介＋上場）、karakuri 231→259（about.karakuri.ai/company/：設立 2016年10月3日・代表取締役 小田 志門）、c3reve 214→242。primenumber は /company が 202（本文なし）。**未登録の noindex 社で300字に届く社は無い**（上場社でも +80 前後・基底が 215 以下）。水増しはしないので noindex 解除は0
 - 代わりに公式と食い違う値: Speee（登録済み・noindex）の資本金 2,906,030千円（2025/9/30）→ 公式 speee.jp/company/（12/18 curl・200）2,996,111千円（2026年9月30日）。あわせて 従業員数 679名（2026年9月30日）・上場に証券コード 4499・代表取締役 CEO 大塚 英樹・所在地を登録。固有本文 215→267 で noindex のまま（49）。out の表示テキスト差分は company/speee のみ。source `169178d` → deploy `85e31cf55`
 - 次の候補なし（facts 登録だけでは届かない）。300字に届かせるには会社ページに事実の節を足す設計判断が要る
+
+### 2026-12-19（朝）既定案 nttdata noindex のまま／CINC（company-facts の checkedAt 最古 8/7 群）を公式で照合
+- 既定案（12/18 宣言・回答なし）: nttdata は noindex のまま（company-noindex.json 変更なし・ビルド後も noindex, follow）
+- CINC 公式 `https://www.cinc-j.co.jp/about/`（12/19 curl・UA 指定なし・200）＝資本金 944百万円（資本準備金等含む）・従業員数 114名（連結、2025年10月31日時点）・本社 東京都港区虎ノ門1丁目21-19 東急虎ノ門ビル6階・代表取締役社長 石松 友典＝登録値とすべて一致。未登録だった 設立日 2014年4月、`/ir/stock/` の 証券コード 4378・東京証券取引所グロース を追加し checkedAt 12-19
+- HEAD の worktree（/tmp/d1219-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（263頁・noindex 49）。表示テキストの差分は company/cinc-j のみ・計測リンク 0。source `c62926e` → deploy `5fa4d8301`
+- 次の照合候補（checkedAt 8/7 のまま）: ナイル・PLAN-B（hq が「大阪本社: 〒550-0013」で住所が欠けている）・ニュートラルワークス（従業員 2024年4月現在）・Queue・メディアエクシード・バクリ（infoPageUrl なし）
