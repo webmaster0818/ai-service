@@ -40,8 +40,10 @@
   "name": "株式会社CINC",
   "officialUrl": "https://www.cinc-j.co.jp/",
   "infoPageUrl": "https://www.cinc-j.co.jp/about/",
+  "founded": "2014年4月",
   "capital": "944百万円（資本準備金等含む）",
   "employees": "114名（連結、2025年10月31日時点）",
+  "listing": "東京証券取引所グロース（証券コード：4378）",
   "hq": "東京都港区虎ノ門1丁目21-19 東急虎ノ門ビル6階",
   "representative": "代表取締役社長 石松 友典",
   "mentions": {
@@ -51,7 +53,7 @@
    "AIO": true,
    "生成AI": false
   },
-  "checkedAt": "2026-08-07"
+  "checkedAt": "2026-12-19"
  },
  {
   "name": "株式会社PLAN-B",
