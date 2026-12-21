@@ -711,3 +711,8 @@
 - 公式 `https://www.plan-b.co.jp/company/`（12/20 curl・UA 指定なし・200）＝設立 平成15年10月22日（沿革 2003/10 有限会社 PLAN-B を設立・2007/05 株式会社に組織変更）・代表取締役 鳥居本 真徳・従業員数 265名 ※2025年12月現在（グループ会社含む）・資本金 100,000,000円＝登録値と一致。欠けていた所在地を補完（大阪本社 〒550-0013 大阪市西区新町1-28-3 四ツ橋グランスクエア 6階／東京本社 〒141-0022 東京都品川区東五反田2-5-9 CIRCLES with 島津山 3階）、設立を「2003年10月22日（有限会社 PLAN-B として設立）」（foundingDate が出る形）、代表者に役職。checkedAt 12-20。mentions は再判定していない
 - HEAD の worktree（/tmp/d1220-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（263頁・noindex 49）。表示テキストの差分は company/plan-b のみ（noindex のまま）・計測リンク 0。source `3c496f5` → deploy `8c42e6c5a`
 - 次の照合候補（checkedAt 8/7 のまま）: ナイル・ニュートラルワークス（従業員 2024年4月現在）・Queue・メディアエクシード・バクリ（infoPageUrl なし）
+
+### 2026-12-21（朝）ニュートラルワークス（company-facts の checkedAt 最古 8/7 群）を公式で照合
+- 公式 `https://n-works.link/company`（12/21 curl・UA 指定なし・200）＝代表取締役 三木 五月・設立 2016年12月・資本金 10,000,000円・従業員数 32名（2024年4月現在＝公式の表記のまま更新なし）＝登録値と一致。欠けていた所在地を補完（〒251-0041 神奈川県藤沢市辻堂神台2丁目2番地1 アイクロス湘南8階A号室）、設立の表記ゆれ「2016 年 12 月」→「2016年12月」、checkedAt 12-21。mentions は再判定していない
+- HEAD の worktree（/tmp/d1221-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 49）。表示テキストの差分は company/n-works のみ（noindex のまま）・sitemap 差分なし・計測リンク 0。source `e822d08` → deploy `0b11a2e6f`
+- 次の照合候補（checkedAt 8/7 のまま）: ナイル・Queue・メディアエクシード・バクリ（infoPageUrl なし）
