@@ -77,9 +77,10 @@
   "name": "株式会社ニュートラルワークス",
   "officialUrl": "https://n-works.link/",
   "infoPageUrl": "https://n-works.link/company",
-  "founded": "2016 年 12 月",
+  "founded": "2016年12月",
   "capital": "10,000,000円",
   "employees": "32名（2024年4月現在）",
+  "hq": "〒251-0041 神奈川県藤沢市辻堂神台2丁目2番地1 アイクロス湘南8階A号室",
   "representative": "代表取締役 三木 五月",
   "mentions": {
    "AEO": false,
@@ -88,7 +89,7 @@
    "AIO": true,
    "生成AI": false
   },
-  "checkedAt": "2026-08-07"
+  "checkedAt": "2026-12-21"
  },
  {
   "name": "バクリ株式会社",
