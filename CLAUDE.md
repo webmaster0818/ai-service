@@ -716,3 +716,8 @@
 - 公式 `https://n-works.link/company`（12/21 curl・UA 指定なし・200）＝代表取締役 三木 五月・設立 2016年12月・資本金 10,000,000円・従業員数 32名（2024年4月現在＝公式の表記のまま更新なし）＝登録値と一致。欠けていた所在地を補完（〒251-0041 神奈川県藤沢市辻堂神台2丁目2番地1 アイクロス湘南8階A号室）、設立の表記ゆれ「2016 年 12 月」→「2016年12月」、checkedAt 12-21。mentions は再判定していない
 - HEAD の worktree（/tmp/d1221-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 49）。表示テキストの差分は company/n-works のみ（noindex のまま）・sitemap 差分なし・計測リンク 0。source `e822d08` → deploy `0b11a2e6f`
 - 次の照合候補（checkedAt 8/7 のまま）: ナイル・Queue・メディアエクシード・バクリ（infoPageUrl なし）
+
+### 2026-12-22（朝）ナイル（company-facts の checkedAt 最古 8/7 群）を公式で照合
+- 公式 `https://nyle.co.jp/company/about/`（12/22 curl・UA 指定なし・200）＝設立 2007年1月15日・代表取締役社長 高橋飛翔・東証グロース（5618）は一致。従業員数 268名→「274名（連結・2026年8月末日現在）」に更新、本社所在地を補完（〒141-0022 東京都品川区東五反田1-24-2 JRE東五反田一丁目ビル7F）、hq_raw_rejected 削除、checkedAt 12-22。資本金は会社概要ページに記載なし＝足していない。mentions は再判定していない
+- HEAD の worktree（/tmp/d1222-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 49）。表示テキストの差分は company/nyle のみ（noindex のまま）・sitemap 差分なし・計測リンク 0。source `8be2c5f` → deploy `a99d93826`
+- 次の照合候補（checkedAt 8/7 のまま）: Queue・メディアエクシード・バクリ（infoPageUrl なし）
