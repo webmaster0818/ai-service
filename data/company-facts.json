@@ -4,8 +4,9 @@
   "officialUrl": "https://nyle.co.jp/",
   "infoPageUrl": "https://nyle.co.jp/company/about/",
   "founded": "2007年1月15日",
-  "employees": "268名",
+  "employees": "274名（連結・2026年8月末日現在）",
   "listing": "東京証券取引所 グロース市場（証券コード：5618）",
+  "hq": "〒141-0022 東京都品川区東五反田1-24-2 JRE東五反田一丁目ビル7F",
   "representative": "代表取締役社長 高橋飛翔",
   "mentions": {
    "AEO": false,
@@ -14,8 +15,7 @@
    "AIO": false,
    "生成AI": true
   },
-  "checkedAt": "2026-08-07",
-  "hq_raw_rejected": "Google Maps"
+  "checkedAt": "2026-12-22"
  },
  {
   "name": "株式会社Speee",
