@@ -94,7 +94,9 @@
  {
   "name": "バクリ株式会社",
   "officialUrl": "https://www.bakuri.co.jp/",
-  "infoPageUrl": null,
+  "infoPageUrl": "https://www.bakuri.co.jp/company/about/",
+  "hq": "〒150-0001 東京都渋谷区神宮前 1-5-8 神宮前タワービルディング 14 階",
+  "representative": "代表取締役 荒川 大史",
   "mentions": {
    "AEO": false,
    "LLMO": true,
@@ -102,16 +104,17 @@
    "AIO": true,
    "生成AI": true
   },
-  "checkedAt": "2026-08-07"
+  "checkedAt": "2026-12-23"
  },
  {
   "name": "Queue株式会社",
   "officialUrl": "https://queue-tech.jp/",
   "infoPageUrl": "https://queue-tech.jp/company",
+  "founded": "2024年4月",
   "capital": "115万円",
   "employees": "49人 (業務委託含む)",
   "hq": "〒104-0061 東京都中央区銀座8丁目17-5 THE HUB 銀座 OCT",
-  "representative": "谷口 太一",
+  "representative": "代表者 谷口 太一",
   "mentions": {
    "AEO": false,
    "LLMO": true,
@@ -119,7 +122,7 @@
    "AIO": false,
    "生成AI": false
   },
-  "checkedAt": "2026-08-07"
+  "checkedAt": "2026-12-23"
  },
  {
   "name": "株式会社メディアエクシード",
@@ -127,8 +130,9 @@
   "infoPageUrl": "https://mediaexceed.co.jp/company/",
   "founded": "2013年12月27日",
   "capital": "10,000,000円",
-  "employees": "社員34名／アルバイト11名",
-  "representative": "Shinya Kasuga",
+  "employees": "社員34名／アルバイト11名（3拠点合計・2025年1月現在）",
+  "hq": "〒160-0022 東京都新宿区新宿2丁目3-11 VORT新宿御苑 7F",
+  "representative": "代表取締役 Shinya Kasuga",
   "mentions": {
    "AEO": false,
    "LLMO": false,
@@ -136,7 +140,7 @@
    "AIO": false,
    "生成AI": false
   },
-  "checkedAt": "2026-08-07"
+  "checkedAt": "2026-12-23"
  },
  {
   "name": "株式会社ギブリー",
