@@ -721,3 +721,8 @@
 - 公式 `https://nyle.co.jp/company/about/`（12/22 curl・UA 指定なし・200）＝設立 2007年1月15日・代表取締役社長 高橋飛翔・東証グロース（5618）は一致。従業員数 268名→「274名（連結・2026年8月末日現在）」に更新、本社所在地を補完（〒141-0022 東京都品川区東五反田1-24-2 JRE東五反田一丁目ビル7F）、hq_raw_rejected 削除、checkedAt 12-22。資本金は会社概要ページに記載なし＝足していない。mentions は再判定していない
 - HEAD の worktree（/tmp/d1222-tox/wt）でビルド（共通ロック下）。precheck ✅ 全項目OK（noindex 49）。表示テキストの差分は company/nyle のみ（noindex のまま）・sitemap 差分なし・計測リンク 0。source `8be2c5f` → deploy `a99d93826`
 - 次の照合候補（checkedAt 8/7 のまま）: Queue・メディアエクシード・バクリ（infoPageUrl なし）
+
+### 2026-12-23（朝）Queue・メディアエクシード・バクリ（company-facts の checkedAt 8/7 群・最後の3社）を公式で照合
+- すべて 12/23 curl・UA 指定なし・200。Queue `https://queue-tech.jp/company`＝資本金・従業員数・所在地・代表者は一致、設立 2024年4月 を追加。メディアエクシード `https://mediaexceed.co.jp/company/`＝設立・資本金・人数は一致、従業員の時点「3拠点合計・2025年1月現在」・本社所在地・役職を補完。バクリ `https://www.bakuri.co.jp/company/about/`＝infoPageUrl・代表取締役 荒川 大史・所在地を登録（設立・資本金・従業員数は公式に記載なし＝足していない）。mentions は再判定していない
+- HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（263頁・noindex 49）。表示の差分は company の3頁のみ（mediaexceed は noindex のまま）・sitemap 差分なし・計測リンク 0。source `d4e1238`・`8363971` → deploy `35bcb9f15`（09:29 反映）
+- checkedAt 8/7 の残りは 0社
