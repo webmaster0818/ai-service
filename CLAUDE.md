@@ -726,3 +726,10 @@
 - すべて 12/23 curl・UA 指定なし・200。Queue `https://queue-tech.jp/company`＝資本金・従業員数・所在地・代表者は一致、設立 2024年4月 を追加。メディアエクシード `https://mediaexceed.co.jp/company/`＝設立・資本金・人数は一致、従業員の時点「3拠点合計・2025年1月現在」・本社所在地・役職を補完。バクリ `https://www.bakuri.co.jp/company/about/`＝infoPageUrl・代表取締役 荒川 大史・所在地を登録（設立・資本金・従業員数は公式に記載なし＝足していない）。mentions は再判定していない
 - HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（263頁・noindex 49）。表示の差分は company の3頁のみ（mediaexceed は noindex のまま）・sitemap 差分なし・計測リンク 0。source `d4e1238`・`8363971` → deploy `35bcb9f15`（09:29 反映）
 - checkedAt 8/7 の残りは 0社
+
+### 2026-12-24（朝）ギブリー・アイティーケアーズ・ECマーケティング・ファーストイノベーション（company-facts の checkedAt 11/7〜11/10 群）を公式で照合
+- 🚨アイティーケアーズ: 旧公式 `it-cares.biz` は全URL 404「当サイトは新ドメインへ移行いたしました」（移転先の記載なし）。検索で見つけた `https://it-cares.jp/company/` の社名・住所・代表・設立が登録値と一致＝同じ会社と確認し、officialUrl・根拠URL・料金・実績を差し替え（service-facts・category-keep・candidates・company-facts）。slug は `it-cares` のまま。料金＝LLMO・AI検索最適化 20,000円／90,000円〜／月29,000円（税別・`/pricing/`）、HP制作 80,000円〜（税別）、実績 300→600件以上（`/company/`）。AEO は `/services/llmo/` に「AEO対策」の明記あり＝aeo 維持
+- 新サイトには AI業務改善コンサル・AIエージェント導入・AI業務自動化・LLMO のサービスページがある＝領域追加の候補（件数が変わるので未実施。category-reject の dx-consul の理由は旧サイト時点のもの）
+- ギブリー: 従業員等 581名の「2025年6月現在」が公式から無くなったので外した。ECマーケティング・ファーストイノベーションは一致。mentions は再判定していない
+- HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（266頁・noindex 49）・計測リンク 0。source `475e565` → deploy `fd1b17d94`
+- 次の照合候補: ウィブレイン 11/11・BOZUP 11/12・ロックスライフ 11/13
