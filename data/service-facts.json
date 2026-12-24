@@ -2859,23 +2859,23 @@
  },
  {
   "name": "アイティーケアーズ合同会社",
-  "officialUrl": "https://it-cares.biz/",
+  "officialUrl": "https://it-cares.jp/",
   "categories": [
    "aeo",
    "web-seisaku"
   ],
   "categorySource": {
-   "aeo": "https://it-cares.biz/aeo/service/",
-   "web-seisaku": "https://it-cares.biz/homepage-development"
+   "aeo": "https://it-cares.jp/services/llmo/",
+   "web-seisaku": "https://it-cares.jp/services/homepage-development/"
   },
   "priceDisclosed": true,
-  "priceNote": "AEO対策は ① AEO内部調整提示書の発行 20,000円 ② AEO対策改善・最適化 90,000円〜 ③ AEO対策＋SEO対策プラン 月29,000円（いずれも税別）。ホームページ制作は 80,000円〜（税表記なし）。内容やページ数・機能追加により変動する目安です",
-  "priceSource": "https://it-cares.biz/price",
+  "priceNote": "AEO対策を含む「LLMO・AI検索最適化」は ① 診断・改善提案 20,000円 ② 改善・最適化 90,000円〜 ③ SEO＋AI検索最適化 継続対策 月29,000円（いずれも税別）。ホームページ制作は 80,000円〜（税別）。ページ数や必要な機能などにより変動します",
+  "priceSource": "https://it-cares.jp/pricing/",
   "casesDisclosed": true,
-  "casesCount": "300件以上のホームページ制作・リニューアル・Web支援（AEO対策のみの数字ではありません）",
-  "casesSource": "https://it-cares.biz/works",
+  "casesCount": "600件以上のホームページ制作実績（2009年の事業開始以来の累計。AEO対策のみの数字ではありません）",
+  "casesSource": "https://it-cares.jp/company/",
   "pagesChecked": 15,
-  "checkedAt": "2026-11-08"
+  "checkedAt": "2026-12-24"
  },
  {
   "name": "ECマーケティング株式会社",
