@@ -276,7 +276,7 @@
    "web-seisaku": "https://webrain.co.jp/service/"
   },
   "株式会社BOZUP": {
-   "aeo": "https://bozup.co.jp/web-service/",
+   "aeo": "https://bozup.co.jp/",
    "llmo": "https://bozup.co.jp/web-service/",
    "web-seisaku": "https://bozup.co.jp/web-service/"
   },
@@ -684,7 +684,7 @@
   },
   "株式会社BOZUP": {
    "priceDisclosed": true,
-   "priceNote": "AI検索対策サイト制作（SEO・MEO・AEO）は制作費 120,000円〜（税別・初回のみ）、月額 20,000円〜（税別・MEO・AEO運用、ドメイン・サーバー費、月1回の更新を含む）。オプションは追加ページ 12,000円ほか（税別）。広告費は別途です",
+   "priceNote": "公式サイト制作は制作費 120,000円〜（税別・初回のみ）、月額 30,000円〜（税別・ドメイン・サーバー費、月1回の更新、Googleマップの口コミ・投稿運用、AIの回答に引用されているかの月次チェック、月次レポートを含む）。オプションは追加ページ 12,000円ほか（税別）（料金は2026-12-25 確認）",
    "priceSource": "https://bozup.co.jp/web-service/",
    "casesDisclosed": true,
    "casesCount": null,
