@@ -756,3 +756,10 @@
 - cantik の会社概要（所在地・代表・設立・資本金・従業員）、国税庁の2法人、合同会社CANTIK の公式サイトも一致。company-summary の checkedAt は MV の説明欄を開き直していないので 11/26 のまま（料金の行だけ本文に 12/27 確認と記載）
 - HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（272頁・noindex 49）・計測リンク 0。deploy `5ec67078a`
 - 次の照合候補: Tabi Life／トライエッジ 11/19・IDEATECH 11/21
+
+### 2026-12-28（朝）アイティーケアーズの領域追加（既定案）・Tabi Life・トライエッジを公式で照合
+- すべて 12/28 curl・UA 指定なし・200。アイティーケアーズは it-cares.jp のサービスページを1領域ずつ読み、5領域を追加（2→7）: llmo `/services/llmo/`・ai-kaihatsu `/services/ai-development/`・ai-agent `/services/ai-agent-setup/`・gyomu-jidoka `/services/ai-automation/`・dx-consul `/services/ai-agent-planning/`（AI導入のコンサルティング。旧サイト時点の category-reject は削除）。rag は開発の「想定例」に社内資料検索があるだけなので見送り
+- トライエッジ: 料金は全件一致。「税込・税別の記載なし」→ 公式に「税別」の明記。AI社員（TRIEDGE AGENT・`/service/ai-staff`）は ai-agent の候補だが件数が変わるため判断待ち。Tabi Life: 会社情報・実績は一致、AEO の3プラン名を追記（金額は非公表のまま）
+- ⚠️ `fetch-service-facts.py --rescore --dry` は遅く途中で止めた（差分0は未確認。keep/facts と service-facts の一致は3社とも確認）。このスクリプトは未キャッシュのURLをブラウザ風UAで取りに行くので注意
+- HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（274頁・noindex 49）・計測リンク 0。source `b087ef2` → deploy `2bf7a04eb`
+- 次の照合候補: IDEATECH 11/21
