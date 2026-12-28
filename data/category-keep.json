@@ -256,7 +256,12 @@
   },
   "アイティーケアーズ合同会社": {
    "aeo": "https://it-cares.jp/services/llmo/",
-   "web-seisaku": "https://it-cares.jp/services/homepage-development/"
+   "web-seisaku": "https://it-cares.jp/services/homepage-development/",
+   "llmo": "https://it-cares.jp/services/llmo/",
+   "ai-agent": "https://it-cares.jp/services/ai-agent-setup/",
+   "gyomu-jidoka": "https://it-cares.jp/services/ai-automation/",
+   "ai-kaihatsu": "https://it-cares.jp/services/ai-development/",
+   "dx-consul": "https://it-cares.jp/services/ai-agent-planning/"
   },
   "ECマーケティング株式会社": {
    "aeo": "https://ecmarketing.co.jp/service/promotion/seo/",
@@ -604,7 +609,7 @@
   },
   "株式会社トライエッジ": {
    "priceDisclosed": true,
-   "priceNote": "AEO対策（AEO基盤）：初期費用（STEP0：診断・測定基盤の構築）100,000円＋月額350,000円（最低契約期間6ヶ月）。AI検索可視化オプションを足すと月額450,000円。Webサイト構築（AEO対応・作り直しでの実装）は月額150,000円〜（初期費用なし・最低6ヶ月）。ビジネスAI実践研修は1名400,000円（3〜10名・オフライン2日間計11時間）。無料AEO診断あり。税込・税別の記載なし",
+   "priceNote": "AEO対策（AEO基盤）：初期費用（STEP0：診断・測定基盤の構築）100,000円＋月額350,000円（最低契約期間6ヶ月）。AI検索可視化オプションを足すと月額450,000円。Webサイト構築（AEO対応・作り直しでの実装）は月額150,000円〜（初期費用なし・最低6ヶ月）。ビジネスAI実践研修は1名400,000円（3〜10名・オフライン2日間計11時間）。無料AEO診断あり。いずれも税別",
    "priceSource": "https://triedge.co.jp/service/price",
    "casesDisclosed": true,
    "casesCount": "支援実績 140社超（2026年8月時点。HubSpot・Zoho の CRM 導入支援を含む全社の数字で、AEO対策に限った件数ではありません）",
@@ -652,7 +657,7 @@
   },
   "アイティーケアーズ合同会社": {
    "priceDisclosed": true,
-   "priceNote": "AEO対策を含む「LLMO・AI検索最適化」は ① 診断・改善提案 20,000円 ② 改善・最適化 90,000円〜 ③ SEO＋AI検索最適化 継続対策 月29,000円（いずれも税別）。ホームページ制作は 80,000円〜（税別）。ページ数や必要な機能などにより変動します",
+   "priceNote": "AEO対策を含む「LLMO・AI検索最適化」は ① 診断・改善提案 20,000円 ② 改善・最適化 90,000円〜 ③ SEO＋AI検索最適化 継続対策 月29,000円（いずれも税別）。ホームページ制作は 80,000円〜（税別）。ページ数や必要な機能などにより変動します。AI業務改善コンサルティング、AIエージェント導入・構築、AI業務自動化、AI業務システム開発は個別見積りです",
    "priceSource": "https://it-cares.jp/pricing/",
    "casesDisclosed": true,
    "casesCount": "600件以上のホームページ制作実績（2009年の事業開始以来の累計。AEO対策のみの数字ではありません）",
@@ -732,7 +737,7 @@
   },
   "Tabi Life株式会社": {
    "priceDisclosed": null,
-   "priceNote": "AEOサービスのページは「料金は市場と業種に応じて設定します」で金額の記載はありません（ITコンサルティングもプロジェクトの内容や体制に応じた見積り）",
+   "priceNote": "AEOサービスは AEO Audit（単発）、AEOエコシステム（月額・四半期ごとに再監査）、AEOエコシステム Pro（月額・毎月再監査）の3プランです。料金は市場と業種に応じて設定され、金額の記載はありません（ITコンサルティングもプロジェクトの内容や体制に応じた見積り）",
    "priceSource": "https://tabilife.co.jp/aeo/",
    "casesDisclosed": true,
    "casesCount": "日本国内で400以上、ベトナムで15以上の施設に導入（ホテル・飲食・イベント向けプロダクトの導入施設数で、AEOに限った件数ではありません）",
