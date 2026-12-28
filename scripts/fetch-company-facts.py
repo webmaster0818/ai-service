@@ -20,8 +20,8 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# 2026-12-28 ブラウザの UA を装わない（robots.txt を先に読んでから使うこと）
+UA = "facts-checker/1.0"
 
 # 会社概要ページの候補パス（サイトごとに構造が違うため総当たりで探す）
 INFO_PATHS = [

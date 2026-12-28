@@ -21,8 +21,8 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# 2026-12-28 ブラウザの UA を装わない（robots.txt を先に読んでから使うこと）
+UA = "facts-checker/1.0"
 
 # ⚠️ 日本語だけで判定すると、公式サイトが英語のみの会社（Sakana AI等）が
 #    「カテゴリ判定不可」になる。英語表現も併記して拾えるようにする。
