@@ -763,3 +763,8 @@
 - ⚠️ `fetch-service-facts.py --rescore --dry` は遅く途中で止めた（差分0は未確認。keep/facts と service-facts の一致は3社とも確認）。このスクリプトは未キャッシュのURLをブラウザ風UAで取りに行くので注意
 - HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（274頁・noindex 49）・計測リンク 0。source `b087ef2` → deploy `2bf7a04eb`
 - 次の照合候補: IDEATECH 11/21
+
+### 2026-12-29（朝）BOZUP を LLMO から外す（既定案）・IDEATECH を公式で照合
+- すべて 12/29 curl・UA 指定なし・200。BOZUP は公式の静的サイトマップ全10ページを取得し、HTML 全文に LLMO・GEO・AIO・生成エンジン・llms.txt が0件（トップは「AI検索・AI引用対策（AEO）」）＝llmo を外した（3→2領域: aeo・web-seisaku。LLMO 51→50社。件数・title・構造化データはデータから自動計算）。category-reject に理由を追加。制作費 120,000円〜・月額 30,000円〜（税別）、会社概要は一致
+- 🚨IDEATECH: 「LLMO（IDEA LLMO）は金額の掲載なし」が古かった。`/pricing/`（最終更新 2026年12月7日）と `/service/idea-llmo/` に金額あり＝コンサルティング 初期 50万円・6ヶ月 月額60万円／12ヶ月 月額45万円、実行支援 月額50万円／40万円／60万円（税別）。AEO（X-Questions）は見積もりのまま。priceSource を `/pricing/` に。IDEA DESIGN・IDEA AI の金額、支援企業数 800社以上、会社概要、4領域の根拠は一致。mentions は再判定していない
+- 料金欄に「金額の掲載なし」と書いた他社も、後から公開されている可能性がある（次の照合の観点）
