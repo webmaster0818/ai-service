@@ -297,8 +297,7 @@
   },
   "株式会社Makutane": {
    "aeo": "https://makutane.co.jp/aeo/",
-   "llmo": "https://makutane.co.jp/aeo/",
-   "web-seisaku": "https://makutane.co.jp/service/"
+   "llmo": "https://makutane.co.jp/aeo/"
   },
   "株式会社BLJ": {
    "aeo": "https://www.bankluck-japan.co.jp/aio/",
@@ -712,7 +711,7 @@
   },
   "株式会社Makutane": {
    "priceDisclosed": true,
-   "priceNote": "AI検索対策（AEO・LLMO）・SEOは、初期診断 1回15万円、初期実装 30万〜45万円（規模により別途見積もり）、継続コンサルティング 月額20万円〜。複数ブランド・独自調査は個別見積もり。広告運用は月額広告費の20％（最低月額5万円、広告媒体費と制作・改修費は別途）。いずれも税別（料金は2026-12-26 確認）",
+   "priceNote": "AI検索対策（AEO・LLMO）・SEOは、初期診断 1回15万円、初期実装 30万〜45万円（規模により別途見積もり）、継続コンサルティング 月額20万円〜。複数ブランド・独自調査は個別見積もり。広告運用は月額広告費の20％（最低月額5万円、広告媒体費と制作・改修費は別途）。いずれも税別",
    "priceSource": "https://makutane.co.jp/service/",
    "casesDisclosed": true,
    "casesCount": null,
