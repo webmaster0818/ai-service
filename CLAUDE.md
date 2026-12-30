@@ -768,3 +768,9 @@
 - すべて 12/29 curl・UA 指定なし・200。BOZUP は公式の静的サイトマップ全10ページを取得し、HTML 全文に LLMO・GEO・AIO・生成エンジン・llms.txt が0件（トップは「AI検索・AI引用対策（AEO）」）＝llmo を外した（3→2領域: aeo・web-seisaku。LLMO 51→50社。件数・title・構造化データはデータから自動計算）。category-reject に理由を追加。制作費 120,000円〜・月額 30,000円〜（税別）、会社概要は一致
 - 🚨IDEATECH: 「LLMO（IDEA LLMO）は金額の掲載なし」が古かった。`/pricing/`（最終更新 2026年12月7日）と `/service/idea-llmo/` に金額あり＝コンサルティング 初期 50万円・6ヶ月 月額60万円／12ヶ月 月額45万円、実行支援 月額50万円／40万円／60万円（税別）。AEO（X-Questions）は見積もりのまま。priceSource を `/pricing/` に。IDEA DESIGN・IDEA AI の金額、支援企業数 800社以上、会社概要、4領域の根拠は一致。mentions は再判定していない
 - 料金欄に「金額の掲載なし」と書いた他社も、後から公開されている可能性がある（次の照合の観点）
+
+### 2026-12-30（朝）Makutane を Web制作 から外す（既定案）・料金「掲載なし」の3社を公式で再照合
+- すべて 12/30 curl・UA 指定なし・200。Makutane は公式 sitemap の全22ページを語句検索し、Web制作のサービスなし（`/service/` は「AI検索対策・SEO」「広告運用」の2つ。HP・LP の改修はその範囲内）＝web-seisaku を外した（3→2領域: aeo・llmo。Web制作 45→44社。件数・title・構造化データは自動計算）。category-reject に理由を追加。料金は 12/26 から変更なし
+- カンドウ（AEO の FAQ 44件の見出しと料金FAQ）・アズ・マーケティング（AIMention は `/tokusho` に「すべて税込」、AIComms は `aicomms.jp/pricing` に「全て税抜き」）・ECマーケティング（`/service/promotion/llmo_research/` は「お問合せください」）は、AEO/LLMO の金額が今も掲載なし＝値の変更なし。確認日だけ 12/30
+- HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（282頁・noindex 49）・計測リンク 0。source `3af7b77` → deploy `9e8bc6abd`
+- 次の照合候補: aaip 10/9・secondz 10/13・Cozies 10/30（いずれも金額の掲載なし）
