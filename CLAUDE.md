@@ -774,3 +774,9 @@
 - カンドウ（AEO の FAQ 44件の見出しと料金FAQ）・アズ・マーケティング（AIMention は `/tokusho` に「すべて税込」、AIComms は `aicomms.jp/pricing` に「全て税抜き」）・ECマーケティング（`/service/promotion/llmo_research/` は「お問合せください」）は、AEO/LLMO の金額が今も掲載なし＝値の変更なし。確認日だけ 12/30
 - HEAD の worktree でビルド（共通ロック下）。precheck ✅ 全項目OK（282頁・noindex 49）・計測リンク 0。source `3af7b77` → deploy `9e8bc6abd`
 - 次の照合候補: aaip 10/9・secondz 10/13・Cozies 10/30（いずれも金額の掲載なし）
+
+### 2026-12-31（朝）Cozies のWeb制作料金を追加・aaip・secondz を公式で再照合
+- すべて 12/31 curl・UA 指定なし・200（robots 確認済み）。🚨Cozies: 「料金 未確認」→ 公式の Framer 制作支援ページ `/service/ax/framer` に **基本プラン 450,000円〜・カスタムプラン 要見積もり**（税の記載なし・Framer の利用料は別途）の掲載あり＝priceDisclosed null→true・priceSource を差し替え（category-keep の facts も同じ値）。LLMO コンサルティングのページは今も金額の掲載なし。`/company` は 404（会社概要は `/about`）
+- aaip: 会社概要・4領域の根拠・AIソリューションズの4種・FAQ の費用・事例4件とも一致、金額の掲載なし。secondz: 5領域の根拠・導入事例とも一致、`/agentsense` は「有償診断」で金額の掲載なし。確認日だけ 12/31
+- 料金の集計（公開 50→51社・判断できた 68→69社）はデータから自動計算。HEAD の worktree でビルド（他セッションの未追跡記事があるため）
+- 次の照合候補: 料金 null（未確認）の会社のうち、別のサービスページに金額がある例が他にもあり得る（Cozies と同じ型）

@@ -582,9 +582,9 @@
    "casesSource": "https://andmedia.co.jp/company/"
   },
   "株式会社Cozies": {
-   "priceDisclosed": null,
-   "priceNote": "LLMOコンサルティング（GEO/AEO/AIO/AI検索対策）のページに料金の記載はありません（自動抽出された「月額20万円」は広告運用代行のページの記載で、このサービスの料金ではありません）",
-   "priceSource": "https://cozies.jp/service/marketing/geo",
+   "priceDisclosed": true,
+   "priceNote": "FramerによるWeb制作（Framerウェブ制作支援）は基本プラン 450,000円〜・カスタムプランは要見積もり（税込・税別の記載なし。Framerの利用料は別途）。LLMOコンサルティング（GEO/AEO/AIO/AI検索対策）のページには料金の記載がありません（2026-12-31 確認）",
+   "priceSource": "https://cozies.jp/service/ax/framer",
    "casesDisclosed": true,
    "casesCount": null,
    "casesSource": "https://cozies.jp/case"
