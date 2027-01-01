@@ -640,18 +640,18 @@
    "web-seisaku"
   ],
   "categorySource": {
-   "aeo": "https://admano.co.jp/",
-   "llmo": "https://admano.co.jp/",
-   "web-seisaku": "https://admano.co.jp/"
+   "aeo": "https://admano.co.jp/service/llmo-consulting/",
+   "llmo": "https://admano.co.jp/service/llmo-consulting/",
+   "web-seisaku": "https://admano.co.jp/service/"
   },
-  "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
+  "priceDisclosed": true,
+  "priceNote": "SEO・AIO・LLMO統合戦略は初期調査550,000円＋月額で、サイト内部サポート 月110,000円／ノーマル 月220,000円／スタンダード 月330,000円／プレミアム 月550,000円（8か月の総額は1,430,000〜4,950,000円）。戦略だけの依頼は1回550,000円。LLMOコンサルティング（/service/llmo-consulting/）は初期設計550,000円〜・月額110,000円〜で、記事制作・デジタルPR・海外対応は個別見積もり。いずれも税込",
+  "priceSource": "https://admano.co.jp/service/seo-aio-llmo-strategy/",
   "casesDisclosed": true,
   "casesCount": null,
   "casesSource": "https://admano.co.jp/service/",
   "pagesChecked": 15,
-  "checkedAt": "2026-09-23"
+  "checkedAt": "2027-01-01"
  },
  {
   "name": "株式会社プリンシプル",
@@ -1533,8 +1533,8 @@
    "chatbot": "https://www.userlocal.jp/"
   },
   "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
+  "priceNote": "サポートチャットボットは初期費用＋月額費用で従量課金なし、契約は6ヶ月更新です。金額はページに記載がなく、料金表は資料ダウンロードで案内しています（2027-01-01 確認）",
+  "priceSource": "https://chatbot.userlocal.jp/document/price/",
   "casesDisclosed": true,
   "casesCount": null,
   "casesSource": "https://www.userlocal.jp/",
@@ -2217,13 +2217,13 @@
    "ai-kenshu": "https://www.east.co.jp/training/"
   },
   "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
+  "priceNote": "LLMO対策 / AEO対策・Webデザイン・生成AI利活用研修のページに金額の記載はありません。公式サイトのFAQでは、Webサイト制作の費用は目的・ページ数・機能によって変動し、見積もりは無料と案内しています",
+  "priceSource": "https://www.east.co.jp/faq/",
   "casesDisclosed": true,
   "casesCount": null,
   "casesSource": "https://www.east.co.jp/production-record/",
   "pagesChecked": 15,
-  "checkedAt": "2026-10-13"
+  "checkedAt": "2027-01-01"
  },
  {
   "name": "secondz digital株式会社",
@@ -2707,21 +2707,23 @@
   "categories": [
    "aeo",
    "ai-kenshu",
-   "web-seisaku"
+   "web-seisaku",
+   "ai-agent"
   ],
   "categorySource": {
    "aeo": "https://triedge.co.jp/service/aeo",
    "ai-kenshu": "https://triedge.co.jp/service/training",
-   "web-seisaku": "https://triedge.co.jp/service/aeo"
+   "web-seisaku": "https://triedge.co.jp/service/aeo",
+   "ai-agent": "https://triedge.co.jp/service/ai-staff"
   },
   "priceDisclosed": true,
-  "priceNote": "AEO対策（AEO基盤）：初期費用（STEP0：診断・測定基盤の構築）100,000円＋月額350,000円（最低契約期間6ヶ月）。AI検索可視化オプションを足すと月額450,000円。Webサイト構築（AEO対応・作り直しでの実装）は月額150,000円〜（初期費用なし・最低6ヶ月）。ビジネスAI実践研修は1名400,000円（3〜10名・オフライン2日間計11時間）。無料AEO診断あり。いずれも税別",
+  "priceNote": "AEO対策（AEO基盤）：初期費用（STEP0：診断・測定基盤の構築）100,000円＋月額350,000円（最低契約期間6ヶ月）。AI検索可視化オプションを足すと月額450,000円。Webサイト構築（AEO対応・作り直しでの実装）は月額150,000円〜（初期費用なし・最低6ヶ月）。ビジネスAI実践研修は1名400,000円（3〜10名・オフライン2日間計11時間）。AI社員（TRIEDGE AGENT。Slack・Discordで使うAIエージェント）は月額1体30,000円（専門は50,000円）、初期設定50,000円〜（1体目・オンライン。訪問は100,000円）、最低6ヶ月・AIサービスの利用料は別途。無料AEO診断あり。いずれも税別",
   "priceSource": "https://triedge.co.jp/service/price",
   "casesDisclosed": true,
   "casesCount": "支援実績 140社超（2026年8月時点。HubSpot・Zoho の CRM 導入支援を含む全社の数字で、AEO対策に限った件数ではありません）",
   "casesSource": "https://triedge.co.jp/case",
   "pagesChecked": 15,
-  "checkedAt": "2026-12-28"
+  "checkedAt": "2027-01-01"
  },
  {
   "name": "株式会社ウェスタナ",
