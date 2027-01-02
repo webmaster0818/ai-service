@@ -801,3 +801,10 @@
 - 料金の公開 52→54社・判断できた 70→72社（自動計算）
 - 判断待ち: TechSuite の ai-kaihatsu（根拠は新卒採用ページの社員紹介「AIを使った業務効率化ツールの開発も」だけで、受託開発のサービスページが無い）。反対に AEO・Web制作・生成AI研修・内製化支援は公式にサービスがある（`ai-search.techsuite.co.jp/`・`/website-development/`・`/training/`）が領域に未登録＝社数が変わるため未実施
 - 次の照合候補: ピボーテ・キカガク（料金 null）、NTTデータほか checkedAt が 10月のままの会社
+
+### 2027-01-02（昼）会社ページ4社を公式で照合（queue-tech・ai-market・divx を訂正、cinc-j に冒頭の要約を新設）
+- すべて 1/2 curl・UA 指定なし・200（robots 確認済み）。🚨Queue: 「個別見積もり・金額の掲載なし」→ AI検索コンサルティング 月額40万円〜・umoren.ai 月額10万円〜・無料ツールの有料プラン 月額29,800円（税込）（`queue-tech.jp/service`）
+- CINC: 冒頭の要約を新設。料金「記載を確認できず」→ 公開＝AIsearchmap 月額10,000円〜・BPO 月額198,000円（税別）（`aisearchmap.jp`）。AI検索最適化コンサルティング自体は個別見積もり
+- ai-market: サービスの説明を現行の文に（選定は約100社の中から）。divx: プロダクト一覧に AI-OCR・AIコードレビュー・診断・フォレンジック等を追加
+- 料金の公開 54→56社・判断できた 72→73社（自動計算）
+- lion-ai・ai-native は robots.txt が ClaudeBot を拒否＝照合していない（値は 11/18 の確認のまま）。liginc・c3reve は noindex のため要約を足しても検索に出ない＝判断待ち
