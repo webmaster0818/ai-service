@@ -1273,21 +1273,21 @@
    "ai-kenshu"
   ],
   "categorySource": {
-   "aeo": "https://innova-jp.com/",
-   "llmo": "https://innova-jp.com/",
-   "web-seisaku": "https://innova-jp.com/",
-   "naisei-shien": "https://innova-jp.com/",
+   "aeo": "https://innova-jp.com/download/p-service-ai-assessment-diagnosis",
+   "llmo": "https://innova-jp.com/service/ai-assessment-diagnosis",
+   "web-seisaku": "https://innova-jp.com/service/web-improvement-outsourcing/marketing-website-production",
+   "naisei-shien": "https://innova-jp.com/download/p-service-ai-content-inhouse",
    "dx-consul": "https://innova-jp.com/download/p-service-ai-content-inhouse",
    "ai-kenshu": "https://innova-jp.com/download/p-service-ai-content-inhouse"
   },
-  "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
+  "priceDisclosed": true,
+  "priceNote": "LP制作（LP AI瞬作）は1ページ150,000円〜（税抜。CMSへの実装は追加費用20,000円）。BtoBマーケティング支援の目安として、Webサイト改善 300万円〜／プロジェクト、コンテンツ制作 50万円〜／月などもFAQに掲載しています（税の記載なし）。LLMO/AIO対策（AI対策診断・改善 伴走支援サービス）のページには金額の掲載がありません",
+  "priceSource": "https://innova-jp.com/service/web-improvement-outsourcing/lp-ai-shunsaku",
   "casesDisclosed": true,
   "casesCount": null,
   "casesSource": "https://innova-jp.com/",
   "pagesChecked": 15,
-  "checkedAt": "2026-09-23"
+  "checkedAt": "2027-01-02"
  },
  {
   "name": "TechSuite株式会社",
@@ -1298,18 +1298,18 @@
    "ai-kaihatsu"
   ],
   "categorySource": {
-   "dx-consul": "https://techsuite.co.jp/",
-   "llmo": "https://techsuite.co.jp/business",
+   "dx-consul": "https://techsuite.co.jp/business/",
+   "llmo": "https://techsuite.co.jp/services/ai-search/",
    "ai-kaihatsu": "https://techsuite.co.jp/recruit-new-grads"
   },
-  "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
-  "casesDisclosed": null,
+  "priceDisclosed": true,
+  "priceNote": "AI検索対策（AI検索パートナーズ）：初期包括調査（単月）40万円〜、月額コンサルティング 月40万円〜。最小構成時の目安額で、対策範囲・サイト規模・目標KPIによって変わり、詳細は個別見積もりと案内しています。AI検索対策の法人研修は、研修資料作成 30万円〜・研修実施（1回）15万円〜で、初回契約時は初期費用20万円が別途（いずれも税込・税別の記載なし）。生成AI/DXコンサルティング事業のページには金額の掲載がありません",
+  "priceSource": "https://ai-search.techsuite.co.jp/price/",
+  "casesDisclosed": true,
   "casesCount": null,
-  "casesSource": null,
+  "casesSource": "https://ai-search.techsuite.co.jp/case/",
   "pagesChecked": 15,
-  "checkedAt": "2026-09-23"
+  "checkedAt": "2027-01-02"
  },
  {
   "name": "株式会社Citadel AI",
@@ -2265,13 +2265,13 @@
    "aeo": "https://aeolabo.boninc.co.jp/llmo-aeo-service"
   },
   "priceDisclosed": null,
-  "priceNote": null,
-  "priceSource": null,
+  "priceNote": "LLMO/AEO対策サービスとWebサイト制作のページに金額の掲載はなく、制作の費用は相談内容と予算に応じて調整すると案内しています。このほか、Web戦略の相談サービス（セカンドオピニオン）は、お試し相談プラン 16,500円・調査・解析プラン 55,000円・改善策ご提案プラン 110,000円（いずれも税込）を掲載しています",
+  "priceSource": "https://boninc.co.jp/service/detail/",
   "casesDisclosed": true,
   "casesCount": null,
   "casesSource": "https://boninc.co.jp/work/",
   "pagesChecked": 15,
-  "checkedAt": "2026-10-13"
+  "checkedAt": "2027-01-02"
  },
  {
   "name": "Ridgelinez株式会社",
